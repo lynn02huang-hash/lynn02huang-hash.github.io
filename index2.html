@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>黄玲儿 · 资深 AI 语音与智能硬件产品经理</title>
+  <meta name="description" content="黄玲儿在线简历：11年智能硬件语音与 AI 大模型产品经验，统筹语音与 AI 产品小组，主负责 AI 中枢、AI 记忆等核心模块；熟悉后端技术逻辑，擅长前端 AI 多模态人机交互设计，兼具项目管理经验与甲乙方双重视角。" />
+
+  <!-- 引入 Inter 与 Noto Sans SC 字体（带优雅系统回退） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- 安全初始化 Tailwind 配置（避免 CDN 未加载时抛出 ReferenceError） -->
+  <script>
+    function applyTailwindConfig() {
+      try {
+        if (typeof window !== 'undefined' && typeof window.tailwind !== 'undefined') {
+          window.tailwind.config = {
+            theme: {
+              extend: {
+                colors: {
+                  paper: '#FAF9F7',
+                  surface: '#FFFFFF',
+                  subtle: '#F5F5F3',
+                  badge: '#EFEFED',
+                  line: '#E6E6E3',
+                  ink: {
+                    DEFAULT: '#141413',
+                    secondary: '#4A4A48',
+                    muted: '#787873',
+                  },
+                  accent: '#18181B',
+                  emeraldDot: '#10B981',
+                },
+                fontFamily: {
+                  sans: [
+                    'Inter',
+                    '"Noto Sans SC"',
+                    '-apple-system',
+                    'BlinkMacSystemFont',
+                    '"PingFang SC"',
+                    '"Hiragino Sans GB"',
+                    '"Microsoft YaHei"',
+                    'sans-serif',
+                  ],
+                },
+              },
+            },
+          };
+        }
+      } catch (err) {
+        // 忽略配置异常，自动使用内置回退样式
+      }
+    }
+  </script>
+
+  <!-- 引入 Tailwind CSS（加载成功自动应用配置；若受网络限制则静默回退至内置样式） -->
+  <script src="https://cdn.tailwindcss.com" onload="applyTailwindConfig()"></script>
+
+  <style>
+    /* 内置回退样式层：仅在 Tailwind CDN 无法加载时生效，Tailwind 加载后自动由更高优先级覆盖 */
+    @layer fallback {
+      *, *::before, *::after { box-sizing: border-box; border: 0 solid #E6E6E3; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: Inter, "Noto Sans SC", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+        line-height: 1.75;
+      }
+      h1, h2, h3, p, ul { margin: 0; }
+      ul { padding-left: 1rem; }
+      a { color: inherit; text-decoration: none; }
+      button { font: inherit; color: inherit; background: transparent; cursor: pointer; padding: 0; }
+
+      .mx-auto { margin-left: auto; margin-right: auto; }
+      .max-w-\[880px\] { max-width: 880px; }
+      .max-w-\[740px\] { max-width: 740px; }
+      .w-full { width: 100%; }
+      .min-w-0 { min-width: 0; }
+      .flex-1 { flex: 1 1 0%; }
+      .shrink-0 { flex-shrink: 0; }
+      .h-14 { height: 3.5rem; }
+      .h-3\.5 { height: 0.875rem; }
+      .w-3\.5 { width: 0.875rem; }
+      .h-1\.5 { height: 0.375rem; }
+      .w-1\.5 { width: 0.375rem; }
+      .w-\[76px\] { width: 76px; }
+      .h-\[96px\] { height: 96px; }
+      .h-full { height: 100%; }
+      .h-5 { height: 1.25rem; }
+      .w-5 { width: 1.25rem; }
+
+      .flex { display: flex; }
+      .inline-flex { display: inline-flex; }
+      .grid { display: grid; }
+      .hidden { display: none; }
+      .flex-col { flex-direction: column; }
+      .flex-wrap { flex-wrap: wrap; }
+      .items-center { align-items: center; }
+      .items-start { align-items: flex-start; }
+      .items-baseline { align-items: baseline; }
+      .justify-center { justify-content: center; }
+      .justify-between { justify-content: space-between; }
+      .grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+      .grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+      .gap-1 { gap: 0.25rem; }
+      .gap-1\.5 { gap: 0.375rem; }
+      .gap-2 { gap: 0.5rem; }
+      .gap-2\.5 { gap: 0.625rem; }
+      .gap-3\.5 { gap: 0.875rem; }
+      .gap-4 { gap: 1rem; }
+      .gap-6 { gap: 1.5rem; }
+      .gap-x-2 { column-gap: 0.5rem; }
+      .gap-y-1 { row-gap: 0.25rem; }
+
+      .space-y-2 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.5rem; }
+      .space-y-3\.5 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.875rem; }
+      .space-y-4 > :not([hidden]) ~ :not([hidden]) { margin-top: 1rem; }
+      .space-y-8 > :not([hidden]) ~ :not([hidden]) { margin-top: 2rem; }
+
+      .p-0\.5 { padding: 0.125rem; }
+      .p-4 { padding: 1rem; }
+      .p-5 { padding: 1.25rem; }
+      .px-2 { padding-left: 0.5rem; padding-right: 0.5rem; }
+      .px-2\.5 { padding-left: 0.625rem; padding-right: 0.625rem; }
+      .px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
+      .px-4 { padding-left: 1rem; padding-right: 1rem; }
+      .px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
+      .py-0\.5 { padding-top: 0.125rem; padding-bottom: 0.125rem; }
+      .py-1 { padding-top: 0.25rem; padding-bottom: 0.25rem; }
+      .py-1\.5 { padding-top: 0.375rem; padding-bottom: 0.375rem; }
+      .py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+      .py-5 { padding-top: 1.25rem; padding-bottom: 1.25rem; }
+      .pt-8 { padding-top: 2rem; }
+      .pt-10 { padding-top: 2.5rem; }
+      .pb-3 { padding-bottom: 0.75rem; }
+      .pb-20 { padding-bottom: 5rem; }
+      .pl-4 { padding-left: 1rem; }
+
+      .mt-0\.5 { margin-top: 0.125rem; }
+      .mt-1 { margin-top: 0.25rem; }
+      .mb-1 { margin-bottom: 0.25rem; }
+      .mb-1\.5 { margin-bottom: 0.375rem; }
+      .mb-2 { margin-bottom: 0.5rem; }
+      .mb-2\.5 { margin-bottom: 0.625rem; }
+      .mb-3 { margin-bottom: 0.75rem; }
+      .mb-5 { margin-bottom: 1.25rem; }
+      .mb-6 { margin-bottom: 1.5rem; }
+      .mb-8 { margin-bottom: 2rem; }
+      .mb-14 { margin-bottom: 3.5rem; }
+      .scroll-mt-20 { scroll-margin-top: 5rem; }
+
+      .sticky { position: sticky; }
+      .relative { position: relative; }
+      .absolute { position: absolute; }
+      .fixed { position: fixed; }
+      .inset-0 { inset: 0; }
+      .top-0 { top: 0; }
+      .bottom-6 { bottom: 1.5rem; }
+      .left-1\/2 { left: 50%; }
+      .z-40 { z-index: 40; }
+      .z-50 { z-index: 50; }
+
+      .text-left { text-align: left; }
+      .text-center { text-align: center; }
+      .font-normal { font-weight: 400; }
+      .font-medium { font-weight: 500; }
+      .font-semibold { font-weight: 600; }
+      .text-\[11px\] { font-size: 11px; }
+      .text-\[11\.5px\] { font-size: 11.5px; }
+      .text-xs { font-size: 0.75rem; line-height: 1rem; }
+      .text-\[13px\] { font-size: 13px; }
+      .text-\[13\.5px\] { font-size: 13.5px; }
+      .text-sm { font-size: 0.875rem; line-height: 1.25rem; }
+      .text-\[14px\] { font-size: 14px; }
+      .text-\[15px\] { font-size: 15px; }
+      .text-base { font-size: 1rem; line-height: 1.5rem; }
+      .text-xl { font-size: 1.25rem; line-height: 1.75rem; }
+      .text-3xl { font-size: 1.875rem; line-height: 2.25rem; }
+      .leading-snug { line-height: 1.375; }
+      .leading-\[1\.7\] { line-height: 1.7; }
+      .leading-\[1\.75\] { line-height: 1.75; }
+      .leading-\[1\.8\] { line-height: 1.8; }
+      .tracking-tight { letter-spacing: -0.025em; }
+      .list-disc { list-style-type: disc; }
+
+      .bg-paper\/90 { background-color: rgba(250, 249, 247, 0.9); }
+      .bg-surface { background-color: #FFFFFF; }
+      .bg-subtle { background-color: #F5F5F3; }
+      .bg-subtle\/50 { background-color: rgba(245, 245, 243, 0.5); }
+      .bg-badge { background-color: #EFEFED; }
+      .bg-accent { background-color: #18181B; }
+      .bg-emeraldDot { background-color: #10B981; }
+
+      .text-ink { color: #141413; }
+      .text-ink-secondary { color: #4A4A48; }
+      .text-ink-muted { color: #787873; }
+      .text-line { color: #E6E6E3; }
+      .text-white { color: #FFFFFF; }
+
+      .border { border-width: 1px; }
+      .border-t { border-top-width: 1px; }
+      .border-b { border-bottom-width: 1px; }
+      .border-line { border-color: #E6E6E3; }
+      .border-line\/70 { border-color: rgba(230, 230, 227, 0.7); }
+
+      .divide-x > :not([hidden]) ~ :not([hidden]) { border-left-width: 1px; }
+      .divide-y > :not([hidden]) ~ :not([hidden]) { border-top-width: 1px; }
+      .divide-line > :not([hidden]) ~ :not([hidden]) { border-color: #E6E6E3; }
+
+      .rounded-md { border-radius: 0.375rem; }
+      .rounded-lg { border-radius: 0.5rem; }
+      .rounded-xl { border-radius: 0.75rem; }
+      .rounded-full { border-radius: 9999px; }
+
+      .shadow-sm { box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); }
+      .shadow-lg { box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1); }
+      .backdrop-blur-md { backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+      .overflow-hidden { overflow: hidden; }
+      .object-cover { object-fit: cover; }
+      .object-top { object-position: top; }
+      .opacity-0 { opacity: 0; }
+      .opacity-100 { opacity: 1; }
+      .cursor-pointer { cursor: pointer; }
+      .select-none { user-select: none; }
+      .transition-all { transition: all 0.15s ease; }
+      .transition-colors { transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease; }
+      .transition-opacity { transition: opacity 0.15s ease; }
+      .hover\:text-ink:hover { color: #141413; }
+      .hover\:border-ink-muted:hover { border-color: #787873; }
+      .hover\:border-ink-muted\/60:hover { border-color: rgba(120, 120, 115, 0.6); }
+
+      @media (min-width: 640px) {
+        .sm\:inline { display: inline; }
+        .sm\:flex-row { flex-direction: row; }
+        .sm\:items-center { align-items: center; }
+        .sm\:items-baseline { align-items: baseline; }
+        .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .sm\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+        .sm\:divide-y-0 > :not([hidden]) ~ :not([hidden]) { border-top-width: 0; }
+        .sm\:gap-2\.5 { gap: 0.625rem; }
+        .sm\:gap-4 { gap: 1rem; }
+        .sm\:gap-8 { gap: 2rem; }
+        .sm\:w-\[96px\] { width: 96px; }
+        .sm\:h-\[120px\] { height: 120px; }
+        .sm\:p-5 { padding: 1.25rem; }
+        .sm\:p-6 { padding: 1.5rem; }
+        .sm\:px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+        .sm\:pt-14 { padding-top: 3.5rem; }
+        .sm\:mb-16 { margin-bottom: 4rem; }
+        .sm\:text-sm { font-size: 0.875rem; line-height: 1.25rem; }
+        .sm\:text-\[17px\] { font-size: 17px; }
+        .sm\:text-lg { font-size: 1.125rem; line-height: 1.75rem; }
+        .sm\:text-2xl { font-size: 1.5rem; line-height: 2rem; }
+        .sm\:text-4xl { font-size: 2.25rem; line-height: 2.5rem; }
+      }
+
+      @media (min-width: 768px) {
+        .md\:flex { display: flex; }
+        .md\:inline { display: inline; }
+        .md\:grid-cols-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+        .md\:col-span-4 { grid-column: span 4 / span 4; }
+        .md\:col-span-8 { grid-column: span 8 / span 8; }
+        .md\:gap-6 { gap: 1.5rem; }
+      }
+    }
+
+    /* 基础排版与抗锯齿优化 */
+    body {
+      background-color: #FAF9F7;
+      color: #141413;
+      font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* 手风琴平滑展开动画（基于 CSS Grid 过渡，无需固定高度） */
+    .accordion-wrapper {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.32s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+    .accordion-wrapper.is-open {
+      grid-template-rows: 1fr;
+    }
+    .accordion-inner {
+      overflow: hidden;
+    }
+
+    /* 箭头图标旋转 */
+    .chevron-icon {
+      transition: transform 0.28s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+    .is-open-btn .chevron-icon {
+      transform: rotate(180deg);
+    }
+
+    /* 导航激活态下划线指示 */
+    .nav-link {
+      position: relative;
+      transition: color 0.2s ease;
+    }
+    .nav-link.active {
+      color: #141413;
+      font-weight: 500;
+    }
+    .nav-link.active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -4px;
+      height: 1.5px;
+      background-color: #18181B;
+      border-radius: 1px;
+    }
+
+    /* Toast 轻量提示动画 */
+    #toast {
+      transform: translate(-50%, 16px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    #toast.show {
+      transform: translate(-50%, 0);
+      opacity: 1;
+    }
+
+    /* 打印与导出 PDF 专属样式 */
+    @media print {
+      @page {
+        margin: 14mm 15mm;
+        size: A4 portrait;
+      }
+      body {
+        background-color: #FFFFFF !important;
+        color: #141413 !important;
+        font-size: 12px !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      /* 未上传照片时，打印/导出 PDF 自动隐藏空白占位框 */
+      .photo-empty {
+        display: none !important;
+      }
+      .print-container {
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      /* 打印时强制展开全部深度项目 */
+      .accordion-wrapper {
+        grid-template-rows: 1fr !important;
+      }
+      .case-card,
+      .capability-card,
+      .metric-grid {
+        break-inside: avoid;
+        page-break-inside: avoid;
+        background-color: #FFFFFF !important;
+        border-color: #D4D4D0 !important;
+      }
+      section {
+        margin-bottom: 20px !important;
+      }
+    }
+  </style>
+</head>
+<body class="font-sans leading-[1.75] selection:bg-accent selection:text-white">
+
+  <!-- ==================== 顶部极简吸顶导航 ==================== -->
+  <header class="no-print sticky top-0 z-40 border-b border-line bg-paper/90 backdrop-blur-md">
+    <div class="mx-auto flex h-14 max-w-[880px] items-center justify-between px-4 sm:px-6">
+      <!-- 左侧品牌标识 -->
+      <a href="#top" class="flex items-center gap-2 text-sm tracking-tight text-ink hover:opacity-80 transition-opacity shrink-0">
+        <span class="font-semibold">黄玲儿</span>
+        <span class="text-line select-none">/</span>
+        <span class="text-ink-muted text-xs sm:text-sm">AI 语音产品经理</span>
+      </a>
+
+      <!-- 中间锚点导航（仅桌面端显示） -->
+      <nav aria-label="页面导航" class="hidden md:flex items-center gap-6 text-[13px] text-ink-muted">
+        <a href="#experience" class="nav-link hover:text-ink py-1">工作履历</a>
+        <a href="#capabilities" class="nav-link hover:text-ink py-1">核心能力</a>
+        <a href="#cases" class="nav-link hover:text-ink py-1">项目深挖</a>
+        <a href="#education" class="nav-link hover:text-ink py-1">教育资质</a>
+      </nav>
+
+      <!-- 右侧交互控件：双视角切换 + 打印/PDF -->
+      <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+        <!-- 双视角分段控件 -->
+        <div role="tablist" aria-label="阅读视角切换" class="inline-flex items-center rounded-lg border border-line bg-subtle p-0.5 text-xs">
+          <button
+            id="btn-mode-hr"
+            type="button"
+            role="tab"
+            aria-selected="true"
+            onclick="setViewMode('hr')"
+            class="rounded-md px-2.5 py-1 font-medium transition-all bg-accent text-white shadow-sm"
+          >
+            HR 速览
+          </button>
+          <button
+            id="btn-mode-deep"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            onclick="setViewMode('deep')"
+            class="rounded-md px-2.5 py-1 font-medium transition-all text-ink-secondary hover:text-ink"
+          >
+            业务深挖
+          </button>
+        </div>
+
+        <!-- 打印 / 存为 PDF 按钮 -->
+        <button
+          type="button"
+          onclick="window.print()"
+          title="打印或导出为 PDF"
+          class="inline-flex items-center gap-1.5 rounded-lg border border-line bg-surface px-2.5 py-1.5 text-xs font-medium text-ink-secondary hover:border-ink-muted hover:text-ink transition-colors"
+        >
+          <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v8H6v-8z" />
+          </svg>
+          <span class="hidden sm:inline">存为 PDF</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 主内容容器 ==================== -->
+  <main id="top" class="print-container mx-auto max-w-[880px] px-4 pt-10 pb-20 sm:px-6 sm:pt-14">
+
+    <!-- ==================== 模块一：Hero 首屏定位区 ==================== -->
+    <section class="mb-14 sm:mb-16">
+      <!-- 顶部主视觉行：左侧身份定位 + 右侧克制职业照位 -->
+      <div class="mb-5 flex items-center justify-between gap-4 sm:gap-8">
+        <div class="min-w-0 flex-1">
+          <!-- 姓名与核心定位 -->
+          <div>
+            <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight text-ink mb-2">
+              黄玲儿
+            </h1>
+            <p class="text-base sm:text-lg font-medium text-ink-secondary tracking-tight">
+              资深 AI 语音与智能硬件产品经理
+            </p>
+          </div>
+        </div>
+
+        <!-- 职业照容器：部署时将照片命名为 avatar.jpg 放至同目录即可自动加载；预览时支持点击本地选图 -->
+        <div
+          id="photo-frame"
+          onclick="triggerPhotoPicker()"
+          title="点击选择本地职业照预览效果"
+          class="group relative w-[76px] h-[96px] sm:w-[96px] sm:h-[120px] shrink-0 overflow-hidden rounded-xl border border-line bg-subtle cursor-pointer transition-colors hover:border-ink-muted"
+        >
+          <!-- 实际照片（默认尝试加载同目录 avatar.jpg，未找到则静默保持占位态） -->
+          <img
+            id="profile-photo"
+            src="data:image/jpeg;base64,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"
+            alt="黄玲儿职业照"
+            onload="handlePhotoLoad()"
+            onerror="handlePhotoError()"
+            class="absolute inset-0 h-full w-full object-cover object-top opacity-100 transition-opacity"
+          />
+
+          <!-- 无照片时的极简占位提示 -->
+          <div
+            id="photo-placeholder"
+            class="hidden flex h-full w-full flex-col items-center justify-center gap-1 p-2 text-center text-ink-muted"
+          >
+            <svg class="h-5 w-5 text-ink-muted" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" />
+            </svg>
+            <span class="text-[11px] font-medium leading-snug">点击预览<br />职业照</span>
+          </div>
+
+          <!-- 悬停更换提示（打印时自动隐藏） -->
+          <div
+            id="photo-hover-tip"
+            class="no-print absolute inset-0 flex items-center justify-center bg-accent/55 text-[11px] font-medium text-white opacity-0 transition-opacity group-hover:opacity-100"
+          >
+            更换预览
+          </div>
+
+          <input
+            id="photo-input"
+            type="file"
+            accept="image/*"
+            onchange="handlePhotoUpload(event)"
+            class="hidden"
+          />
+        </div>
+      </div>
+
+      <!-- 精炼个人定位摘要 -->
+      <p class="mb-6 max-w-[740px] text-[15px] leading-[1.8] text-ink-secondary">
+        深耕智能硬件语音助手与 AI 大模型落地 11 年，目前统筹 6–7 人语音与 AI 产品小组，主负责 AI 中枢、AI 记忆等核心模块，并有海外语音业务 0–1 筹建经验。既熟悉后端技术框架与实现逻辑，也擅长前端 AI 多模态人机交互设计；兼具项目管理经验与甲乙方双重视角，擅长调动并协同研发交付团队，逻辑清晰、善于拆解复杂问题，英语能力突出。
+      </p>
+
+      <!-- 联系方式与语言资质栏 -->
+      <div class="mb-8 flex flex-wrap items-center gap-2.5 text-[13px]">
+        <!-- 手机（点击复制） -->
+        <button
+          type="button"
+          onclick="copyText('13650962928', '已复制手机号：13650962928')"
+          class="group inline-flex items-center gap-2 rounded-lg border border-line bg-surface px-3 py-1.5 text-ink hover:border-ink-muted transition-colors tabular-nums"
+          title="点击复制手机号"
+        >
+          <svg class="h-3.5 w-3.5 text-ink-muted group-hover:text-ink transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+          </svg>
+          <span class="font-medium">136 5096 2928</span>
+          <span class="no-print text-[11px] text-ink-muted group-hover:text-ink">复制</span>
+        </button>
+
+        <!-- 邮箱（点击复制） -->
+        <button
+          type="button"
+          onclick="copyText('linger.huang@qq.com', '已复制邮箱：linger.huang@qq.com')"
+          class="group inline-flex items-center gap-2 rounded-lg border border-line bg-surface px-3 py-1.5 text-ink hover:border-ink-muted transition-colors"
+          title="点击复制邮箱"
+        >
+          <svg class="h-3.5 w-3.5 text-ink-muted group-hover:text-ink transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+          </svg>
+          <span class="font-medium">linger.huang@qq.com</span>
+          <span class="no-print text-[11px] text-ink-muted group-hover:text-ink">复制</span>
+        </button>
+
+        <!-- 语言资质标签 -->
+        <div class="inline-flex items-center gap-1.5 rounded-lg bg-badge px-3 py-1.5 text-ink-secondary">
+          <span>英语专业八级 (TEM-8)</span>
+          <span class="text-ink-muted">·</span>
+          <span>普通话二级甲等</span>
+        </div>
+      </div>
+
+      <!-- 4 栏核心战绩指标条 -->
+      <div class="metric-grid grid grid-cols-2 sm:grid-cols-4 overflow-hidden rounded-xl border border-line bg-surface divide-y sm:divide-y-0 divide-x divide-line">
+        <div class="p-4 sm:p-5">
+          <div class="text-xl sm:text-2xl font-semibold tracking-tight text-ink tabular-nums">11 年</div>
+          <div class="mt-1 text-xs text-ink-muted leading-snug">语音交互与 AI 硬件产品深耕</div>
+        </div>
+        <div class="p-4 sm:p-5">
+          <div class="text-xl sm:text-2xl font-semibold tracking-tight text-ink tabular-nums">1000 万+</div>
+          <div class="mt-1 text-xs text-ink-muted leading-snug">车载语音累计激活 · 日活 &gt;12%</div>
+        </div>
+        <div class="p-4 sm:p-5">
+          <div class="text-xl sm:text-2xl font-semibold tracking-tight text-ink tabular-nums">0 → 1</div>
+          <div class="mt-1 text-xs text-ink-muted leading-snug">自研交付体系搭建与海外业务起步</div>
+        </div>
+        <div class="p-4 sm:p-5">
+          <div class="text-xl sm:text-2xl font-semibold tracking-tight text-ink">甲乙双视角</div>
+          <div class="mt-1 text-xs text-ink-muted leading-snug">兼具方案商与主机厂项目交付经验</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 模块二：完整工作履历（前置建立信任锚点） ==================== -->
+    <section id="experience" class="scroll-mt-20 mb-14 sm:mb-16">
+      <div class="mb-6 flex items-baseline justify-between border-b border-line pb-3">
+        <h2 class="text-base sm:text-lg font-semibold tracking-tight text-ink">工作履历</h2>
+        <span class="text-xs text-ink-muted">Work Experience</span>
+      </div>
+
+      <div class="space-y-8">
+        <!-- 东风日产 -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-6">
+          <div class="md:col-span-4">
+            <div class="text-xs font-medium text-ink-muted tabular-nums mb-1">2021.08 – 至今</div>
+            <h3 class="text-[15px] font-semibold text-ink leading-snug">
+              东风汽车有限公司<br class="hidden md:inline" />东风日产乘用车公司
+            </h3>
+          </div>
+          <div class="md:col-span-8">
+            <div class="mb-2.5 text-sm font-medium text-ink">
+              AI 产品经理 <span class="text-ink-muted font-normal">· 语音与 AI 产品组长</span>
+            </div>
+            <ul class="space-y-2 text-[14px] leading-[1.75] text-ink-secondary list-disc pl-4 marker:text-ink-muted/60">
+              <li>担任语音与 AI 产品组长，统筹组内 6–7 名产品的业务规划、方案评审与研发交付（覆盖日产、启辰车型车载语音助手、多模交互与 AI 大模型落地），参与从 0 到 1 搭建语音自研交付体系。</li>
+              <li>主负责 AI 中枢、AI 记忆等核心模块的业务场景定义、供应商技术方案评审与量产落地，推进先行技术调研、开发验证与项目导入，加速新技术落地。</li>
+              <li>负责车载语音模块基础埋点规划与日常数据分析，结合用户反馈定位唤不醒、不理解等高频痛点，协同测评团队制定验收标准并推动体验与模型迭代。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="border-t border-line/70"></div>
+
+        <!-- 思必驰 -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-6">
+          <div class="md:col-span-4">
+            <div class="text-xs font-medium text-ink-muted tabular-nums mb-1">2016.03 – 2021.05</div>
+            <h3 class="text-[15px] font-semibold text-ink leading-snug">
+              思必驰科技股份有限公司
+            </h3>
+          </div>
+          <div class="md:col-span-8">
+            <div class="mb-2.5 text-sm font-medium text-ink">
+              产品经理 <span class="text-ink-muted font-normal">· 兼任海外语音产品线负责人（起步期）</span>
+            </div>
+            <ul class="space-y-2 text-[14px] leading-[1.75] text-ink-secondary list-disc pl-4 marker:text-ink-muted/60">
+              <li>负责车载中文语音助手规划、落地、迭代、商业化与运营，打造事业部主力营收方案，实现激活超千万、日活 &gt;12%。</li>
+              <li>后期（约半年）兼任海外语音产品线负责人，负责业务线早期筹建、总体规划与项目对接，推动首批基础海外语音方案完成 0–1 落地。</li>
+              <li>服务上汽、比亚迪、五十铃、奇瑞、顺丰及多家知名互联网汽车厂商与方案商，获客户高度评价。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 模块三：核心能力四象限 ==================== -->
+    <section id="capabilities" class="scroll-mt-20 mb-14 sm:mb-16">
+      <div class="mb-5 flex items-baseline justify-between border-b border-line pb-3">
+        <h2 class="text-base sm:text-lg font-semibold tracking-tight text-ink">核心能力</h2>
+        <span class="text-xs text-ink-muted">Core Competencies</span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4">
+        <!-- 01 -->
+        <article class="capability-card rounded-xl border border-line bg-surface p-5">
+          <div class="mb-2 flex items-center gap-2">
+            <span class="text-xs font-medium text-ink-muted tabular-nums">01</span>
+            <h3 class="text-[15px] font-semibold text-ink">下一代 AI 人机交互定义</h3>
+          </div>
+          <p class="text-[13.5px] leading-[1.7] text-ink-secondary">
+            推进指令式语音向大模型驱动的主动式、多模态交互演进；覆盖 AI 中枢、AI 记忆、端到端语音交互、Multi-Agent 任务编排，以及状态可视化与生成式界面（HMI）设计。
+          </p>
+        </article>
+
+        <!-- 02 -->
+        <article class="capability-card rounded-xl border border-line bg-surface p-5">
+          <div class="mb-2 flex items-center gap-2">
+            <span class="text-xs font-medium text-ink-muted tabular-nums">02</span>
+            <h3 class="text-[15px] font-semibold text-ink">端云大模型与硬件工程落地</h3>
+          </div>
+          <p class="text-[13.5px] leading-[1.7] text-ink-secondary">
+            熟悉语音底层技术框架、实现原理与端云协同架构，深度参与研发全过程，能与算法、模型及端侧平台团队紧密配合，将前沿技术验证（PoC）高效推进至量产交付。
+          </p>
+        </article>
+
+        <!-- 03 -->
+        <article class="capability-card rounded-xl border border-line bg-surface p-5">
+          <div class="mb-2 flex items-center gap-2">
+            <span class="text-xs font-medium text-ink-muted tabular-nums">03</span>
+            <h3 class="text-[15px] font-semibold text-ink">痛点归因与语音体验验收</h3>
+          </div>
+          <p class="text-[13.5px] leading-[1.7] text-ink-secondary">
+            具备车载语音模块基础埋点规划与数据分析能力，善于结合用户反馈定位唤不醒、不理解等高频痛点并推动模型优化；能协同测评团队参考历史基准、行业竞品与跨行业体验制定供应商验收标准。
+          </p>
+        </article>
+
+        <!-- 04 -->
+        <article class="capability-card rounded-xl border border-line bg-surface p-5">
+          <div class="mb-2 flex items-center gap-2">
+            <span class="text-xs font-medium text-ink-muted tabular-nums">04</span>
+            <h3 class="text-[15px] font-semibold text-ink">国际视野与跨团队协同交付</h3>
+          </div>
+          <p class="text-[13.5px] leading-[1.7] text-ink-secondary">
+            英语专业八级，具备海外语音业务早期筹建与基础方案 0–1 落地经验；兼具项目管理经验，擅长调动和协同算法、模型、工程及内外部研发交付团队推进项目落地。
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== 模块四：深度项目复盘 ==================== -->
+    <section id="cases" class="scroll-mt-20 mb-14 sm:mb-16">
+      <div class="mb-5 flex flex-col sm:flex-row sm:items-baseline justify-between gap-1.5 border-b border-line pb-3">
+        <div class="flex items-baseline gap-2.5">
+          <h2 class="text-base sm:text-lg font-semibold tracking-tight text-ink">深度项目复盘</h2>
+          <span class="text-xs text-ink-muted">Selected Case Studies</span>
+        </div>
+        <p class="no-print text-xs text-ink-muted">
+          点击卡片查看架构与交付细节，或在顶部一键切换「业务深挖」
+        </p>
+      </div>
+
+      <div class="space-y-4">
+        <!-- Case 01 -->
+        <article class="case-card rounded-xl border border-line bg-surface transition-colors hover:border-ink-muted/60">
+          <button
+            type="button"
+            id="case-btn-1"
+            aria-expanded="false"
+            aria-controls="case-panel-1"
+            onclick="toggleCase(1)"
+            class="w-full text-left p-5 sm:p-6 focus:outline-none"
+          >
+            <div class="flex items-start justify-between gap-4">
+              <div class="min-w-0 flex-1">
+                <div class="mb-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-ink-muted">
+                  <span class="font-semibold text-ink tabular-nums">CASE 01</span>
+                  <span>·</span>
+                  <span>东风日产 · 语音与 AI 产品组长</span>
+                  <span>·</span>
+                  <span class="tabular-nums">2021.08 – 至今</span>
+                </div>
+                <h3 class="text-base sm:text-[17px] font-semibold text-ink leading-snug mb-2.5">
+                  智能硬件大模型语音演进：AI 中枢体验权衡与 AI 记忆边界定义
+                </h3>
+                <!-- 标签 -->
+                <div class="mb-3 flex flex-wrap gap-1.5">
+                  <span class="rounded-md bg-badge px-2 py-0.5 text-[11.5px] font-medium text-ink-secondary">AI 中枢</span>
+                  <span class="rounded-md bg-badge px-2 py-0.5 text-[11.5px] font-medium text-ink-secondary">AI 记忆</span>
+                  <span class="rounded-md bg-badge px-2 py-0.5 text-[11.5px] font-medium text-ink-secondary">快慢分流与成本权衡</span>
+                  <span class="rounded-md bg-badge px-2 py-0.5 text-[11.5px] font-medium text-ink-secondary">两段式异步反馈</span>
+                  <span class="rounded-md bg-badge px-2 py-0.5 text-[11.5px] font-medium text-ink-secondary">隐私与系统边界</span>
+                </div>
+                <!-- 精简摘要 -->
+                <p class="text-[14px] leading-[1.75] text-ink-secondary">
+                  作为语音与 AI 产品组长，统筹 6–7 人小组推进日产与启辰车型的车载语音与大模型演进；围绕 AI 中枢、AI 记忆等核心模块，主导业务场景定义、供应商技术方案评审与量产落地，在智能化、成本、响应速度与用户隐私之间建立清晰的产品边界。
+                </p>
+              </div>
+              <!-- 展开/收起按钮提示 -->
+              <div class="no-print flex shrink-0 items-center gap-1 rounded-lg border border-line bg-subtle px-2.5 py-1.5 text-xs font-medium text-ink-secondary mt-0.5">
+                <span class="case-toggle-label">展开</span>
+                <svg class="chevron-icon h-3.5 w-3.5 text-ink-muted" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </div>
+            </div>
+          </button>
+
+          <!-- 展开详情 -->
+          <div id="case-panel-1" class="accordion-wrapper">
+            <div class="accordion-inner">
+              <div class="border-t border-line bg-subtle/50 px-5 py-5 sm:px-6 space-y-3.5 text-[13.5px] leading-[1.75] text-ink-secondary">
+                <div>
+                  <span class="font-semibold text-ink">智能化与成本权衡（AI 中枢分流与需求克制）：</span>
+                  面向供应商技术方案与端云成本预算，确立「高频快出 + 长尾大模型」的分流策略——将车控、导航发起与控制、音乐点播及控制等最高频技能保留在快出链路，仅把传统技能无法承接的复杂表达与闲聊百科交由大模型处理；结合驾驶实用性与投入产出比，主动后置了“一句话 10 个意图”、面向用户完整展示 AI 思考过程等高成本炫技场景。
+                </div>
+                <div>
+                  <span class="font-semibold text-ink">准确与响应速度平衡（前端多模兜底设计）：</span>
+                  按场景分级制定延迟与准确标准：疑难问答优先保证准确、容忍适度延迟，车身及车机控制则严格保障高实时性。针对耗时较长的推理链路，在语音播报与界面端配套信息说明和过渡状态，建立清晰的用户心理预期；针对需等待车身信号回传才能确认状态的车控场景，设计「先语音确认指令接收 + 后补充最终执行结果」的两段式异步反馈，消除等待焦虑与交互不确定性。
+                </div>
+                <div>
+                  <span class="font-semibold text-ink">AI 记忆边界与隐私克制：</span>
+                  在评审供应商 AI 记忆方案并定义业务场景时，明确「隐私底线」与「系统解耦」两项原则——果断砍掉未唤醒状态下借助车内摄像头无感监测出行规律（如监测周末双人出行并在规律变化时主动询问或推荐）等易引发隐私反感的越界场景；同时厘清系统职责边界，将驾驶路线偏好等垂直习惯留给导航 App 原生沉淀，避免 AI 记忆系统职责泛化。
+                </div>
+                <div>
+                  <span class="font-semibold text-ink">协同交付与沉淀：</span>
+                  参与从 0 到 1 搭建语音自研交付体系，深度联动供应商研发与内部工程团队对齐业务场景与技术实现，推动多项先行验证成果顺利导入量产车型，沉淀出适配复杂硬件环境的 AI 交互评审与落地范式。
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Case 02 -->
+        <article class="case-card rounded-xl border border-line bg-surface transition-colors hover:border-ink-muted/60">
+          <button
+            type="button"
+            id="case-btn-2"
+            aria-expanded="false"
+            aria-controls="case-panel-2"
+            onclick="toggleCase(2)"
+            class="w-full text-left p-5 sm:p-6 focus:outline-none"
+          >
+            <div class="flex items-start justify-between gap-4">
+              <div class="min-w-0 flex-1">
+                <div class="mb-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-ink-muted">
+                  <span class="font-semibold text-ink tabular-nums">CASE 02</span>
+                  <span>·</span>
+                  <span>东风日产 · 语音与 AI 产品组长</span>
+                  <span>·</span>
+                  <span class="tabular-nums">2021.08 – 至今</span>
+                </div>
+                <h3 class="text-base sm:text-[17px] font-semibold text-ink leading-snug mb-2.5">
+                  语音高频痛点治理：低置信度回流优化与验收标准制定
+                </h3>
+                <div class="mb-3 flex flex-wrap gap-1.5">
+                  <span class="rounded-md bg-badge px-2 py-0.5 text-[11.5px] font-medium text-ink-secondary">唤醒优化</span>
+                  <span class="rounded-md bg-badge px-2 py-0.5 text-[11.5px] font-medium text-ink-secondary">低置信度回流</span>
+                  <span class="rounded-md bg-badge px-2 py-0.5 text-[11.5px] font-medium text-ink-secondary">基础埋点分析</span>
+                  <span class="rounded-md bg-badge px-2 py-0.5 text-[11.5px] font-medium text-ink-secondary">验收标准制定</span>
+                </div>
+                <p class="text-[14px] leading-[1.75] text-ink-secondary">
+                  依托车载语音模块基础埋点与用户反馈，聚焦「唤不醒、不理解」两大最高频痛点，区分软硬件边界并推动软件侧唤醒模型优化；同时协同独立测评团队制定供应商验收标准，为量产体验把关。
+                </p>
+              </div>
+              <div class="no-print flex shrink-0 items-center gap-1 rounded-lg border border-line bg-subtle px-2.5 py-1.5 text-xs font-medium text-ink-secondary mt-0.5">
+                <span class="case-toggle-label">展开</span>
+                <svg class="chevron-icon h-3.5 w-3.5 text-ink-muted" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </div>
+            </div>
+          </button>
+
+          <div id="case-panel-2" class="accordion-wrapper">
+            <div class="accordion-inner">
+              <div class="border-t border-line bg-subtle/50 px-5 py-5 sm:px-6 space-y-3.5 text-[13.5px] leading-[1.75] text-ink-secondary">
+                <div>
+                  <span class="font-semibold text-ink">核心痛点与埋点排障：</span>
+                  梳理车载语音模块基础埋点并结合用户反馈，定位出「语音唤不醒」与「语音不理解」两类最高频痛点；主动区分硬件限制与软件可干预边界，聚焦软件侧可闭环问题定向推进优化。
+                </div>
+                <div>
+                  <span class="font-semibold text-ink">唤醒模型优化（低置信度回流）：</span>
+                  针对“难唤醒”用户场景，发现其在模型侧并非完全无响应，而是落在低于常规唤醒阈值的低置信度区间。根据实测结果设计该阈值区间的录音上报回流机制，后期在云端批量捞取对应音频数据，用于唤醒模型的定向迭代优化。
+                </div>
+                <div>
+                  <span class="font-semibold text-ink">协同共建供应商验收标准：</span>
+                  版本评测由独立测评部门承接，为弥补其对产品方案与行业信息了解不足的问题，由产品侧牵头或协同制定验收要求；标准主要源自三方面——对照过往同类场景的历史验收基准、对齐行业竞品及跨行业类似产品的实际体验水准，以及条件允许下的自行摸底测试，据此向供应商提出同等水平交付要求。
+                </div>
+                <div>
+                  <span class="font-semibold text-ink">实践价值：</span>
+                  将基础数据排查、模型回流调优与跨团队体验把关串联为务实闭环，既有效改善一线用户高频痛点，也为供应商版本准入建立了可落地的体验标尺。
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Case 03 -->
+        <article class="case-card rounded-xl border border-line bg-surface transition-colors hover:border-ink-muted/60">
+          <button
+            type="button"
+            id="case-btn-3"
+            aria-expanded="false"
+            aria-controls="case-panel-3"
+            onclick="toggleCase(3)"
+            class="w-full text-left p-5 sm:p-6 focus:outline-none"
+          >
+            <div class="flex items-start justify-between gap-4">
+              <div class="min-w-0 flex-1">
+                <div class="mb-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-ink-muted">
+                  <span class="font-semibold text-ink tabular-nums">CASE 03</span>
+                  <span>·</span>
+                  <span>思必驰科技 · 产品经理 / 后期兼任海外产品线负责人</span>
+                  <span>·</span>
+                  <span class="tabular-nums">2016.03 – 2021.05</span>
+                </div>
+                <h3 class="text-base sm:text-[17px] font-semibold text-ink leading-snug mb-2.5">
+                  千万级中文语音助手商业化 &amp; 海外语音业务 0–1 起步
+                </h3>
+                <div class="mb-3 flex flex-wrap gap-1.5">
+                  <span class="rounded-md bg-badge px-2 py-0.5 text-[11.5px] font-medium text-ink-secondary">激活超千万</span>
+                  <span class="rounded-md bg-badge px-2 py-0.5 text-[11.5px] font-medium text-ink-secondary">日活 &gt;12%</span>
+                  <span class="rounded-md bg-badge px-2 py-0.5 text-[11.5px] font-medium text-ink-secondary">海外 0-1 起步</span>
+                  <span class="rounded-md bg-badge px-2 py-0.5 text-[11.5px] font-medium text-ink-secondary">头部客户交付</span>
+                </div>
+                <p class="text-[14px] leading-[1.75] text-ink-secondary">
+                  主导车载中文语音助手规划、迭代、运营与商业化，打造事业部主力营收方案（激活超千万、日活高于 12%）；后期（约半年）兼任海外语音产品线负责人，推动首批基础海外语音方案完成 0–1 落地。
+                </p>
+              </div>
+              <div class="no-print flex shrink-0 items-center gap-1 rounded-lg border border-line bg-subtle px-2.5 py-1.5 text-xs font-medium text-ink-secondary mt-0.5">
+                <span class="case-toggle-label">展开</span>
+                <svg class="chevron-icon h-3.5 w-3.5 text-ink-muted" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </div>
+            </div>
+          </button>
+
+          <div id="case-panel-3" class="accordion-wrapper">
+            <div class="accordion-inner">
+              <div class="border-t border-line bg-subtle/50 px-5 py-5 sm:px-6 space-y-3.5 text-[13.5px] leading-[1.75] text-ink-secondary">
+                <div>
+                  <span class="font-semibold text-ink">中文主力产品与客户交付：</span>
+                  负责车载中文语音助手的产品规划、落地、迭代、运营与商业化，打造为事业部主力产品与营收方案，实现激活超千万、日活高于 12%；曾服务上汽、比亚迪、五十铃、奇瑞、顺丰及多家知名互联网汽车厂商与方案商，获客户较高评价。
+                </div>
+                <div>
+                  <span class="font-semibold text-ink">海外产品线 0–1 起步：</span>
+                  后期兼任海外语音产品线负责人（历时约半年），负责业务线早期筹建、整体规划、重点项目对接与人员协同；依托英语专业八级与跨文化沟通能力，推动首批基础海外语音方案完成从无到有的验证与落地。
+                </div>
+                <div>
+                  <span class="font-semibold text-ink">能力沉淀：</span>
+                  在 5 年语音技术方案商历练中，深入理解语音全链路技术原理与甲乙方诉求差异，沉淀了扎实的项目管理、跨组织推进与复杂项目交付能力。
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== 模块五：教育背景与语言资质 ==================== -->
+    <section id="education" class="scroll-mt-20 mb-14 sm:mb-16">
+      <div class="mb-5 flex items-baseline justify-between border-b border-line pb-3">
+        <h2 class="text-base sm:text-lg font-semibold tracking-tight text-ink">教育背景与资质</h2>
+        <span class="text-xs text-ink-muted">Education &amp; Credentials</span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="rounded-xl border border-line bg-surface p-5">
+          <div class="text-xs font-medium text-ink-muted mb-1">教育经历</div>
+          <div class="text-[15px] font-semibold text-ink">广东工业大学</div>
+          <div class="mt-1 text-[13.5px] text-ink-secondary tabular-nums">
+            本科 · 英语专业 · 2012.09 – 2016.06
+          </div>
+        </div>
+        <div class="rounded-xl border border-line bg-surface p-5">
+          <div class="text-xs font-medium text-ink-muted mb-1">资格证书</div>
+          <div class="text-[15px] font-semibold text-ink">英语专业八级（TEM-8）</div>
+          <div class="mt-1 text-[13.5px] text-ink-secondary">
+            普通话二级甲等
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 模块六：极简页脚 ==================== -->
+    <footer class="no-print border-t border-line pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-ink-muted">
+      <p>感谢阅读 · 期待进一步交流下一代 AI 语音与智能硬件交互</p>
+      <div class="flex flex-wrap items-center gap-4">
+        <button type="button" onclick="copyText('13650962928', '已复制手机号：13650962928')" class="hover:text-ink transition-colors">
+          复制电话
+        </button>
+        <button type="button" onclick="copyText('linger.huang@qq.com', '已复制邮箱：linger.huang@qq.com')" class="hover:text-ink transition-colors">
+          复制邮箱
+        </button>
+        <button type="button" onclick="window.print()" class="hover:text-ink transition-colors">
+          打印 / 导出 PDF
+        </button>
+        <a href="#top" class="hover:text-ink transition-colors">
+          回到顶部 ↑
+        </a>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ==================== 轻量底部 Toast 提示 ==================== -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="no-print fixed bottom-6 left-1/2 z-50 rounded-full bg-accent px-4 py-2 text-xs font-medium text-white shadow-lg"
+  >
+    已复制到剪贴板
+  </div>
+
+  <!-- ==================== 交互逻辑脚本 ==================== -->
+  <script>
+    const CASE_IDS = [1, 2, 3];
+    let toastTimer = null;
+    let currentPhotoUrl = null;
+
+    /**
+     * 触发本地职业照选择器（仅用于本地实时预览，不上传至任何服务器）
+     */
+    function triggerPhotoPicker() {
+      const input = document.getElementById('photo-input');
+      if (input) input.click();
+    }
+
+    /**
+     * 照片加载成功时切换展示态
+     */
+    function handlePhotoLoad() {
+      const frame = document.getElementById('photo-frame');
+      const img = document.getElementById('profile-photo');
+      const placeholder = document.getElementById('photo-placeholder');
+      const hoverTip = document.getElementById('photo-hover-tip');
+
+      if (frame) frame.classList.remove('photo-empty');
+      if (img) {
+        img.classList.remove('opacity-0');
+        img.classList.add('opacity-100');
+      }
+      if (placeholder) placeholder.classList.add('hidden');
+      if (hoverTip) {
+        hoverTip.classList.remove('hidden');
+        hoverTip.classList.add('flex');
+      }
+    }
+
+    /**
+     * 默认 avatar.jpg 未放置时静默保持极简占位态
+     */
+    function handlePhotoError() {
+      const frame = document.getElementById('photo-frame');
+      const img = document.getElementById('profile-photo');
+      const placeholder = document.getElementById('photo-placeholder');
+
+      if (frame) frame.classList.add('photo-empty');
+      if (img) {
+        img.classList.add('opacity-0');
+        img.classList.remove('opacity-100');
+      }
+      if (placeholder) placeholder.classList.remove('hidden');
+    }
+
+    /**
+     * 处理本地选图并生成浏览器本地预览
+     */
+    function handlePhotoUpload(event) {
+      try {
+        const file = event.target && event.target.files && event.target.files[0];
+        if (!file) return;
+        const img = document.getElementById('profile-photo');
+        if (!img) return;
+
+        if (currentPhotoUrl) {
+          URL.revokeObjectURL(currentPhotoUrl);
+        }
+        currentPhotoUrl = URL.createObjectURL(file);
+        img.src = currentPhotoUrl;
+        showToast('已加载本地照片预览（部署时放同目录 avatar.jpg 即可）');
+      } catch (err) {
+        showToast('照片预览失败，请换一张图片重试');
+      }
+    }
+
+    /**
+     * 显示底部轻量 Toast 提示
+     */
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      if (!toast) return;
+      toast.textContent = message;
+      toast.classList.add('show');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.remove('show');
+      }, 2200);
+    }
+
+    /**
+     * 复制文本到剪贴板（兼容 iFrame 与移动端浏览器）
+     */
+    function copyText(text, successMsg) {
+      try {
+        const textarea = document.createElement('textarea');
+        textarea.value = text;
+        textarea.setAttribute('readonly', '');
+        textarea.style.position = 'fixed';
+        textarea.style.opacity = '0';
+        textarea.style.left = '-9999px';
+        document.body.appendChild(textarea);
+        textarea.select();
+        textarea.setSelectionRange(0, textarea.value.length);
+        const copied = document.execCommand('copy');
+        document.body.removeChild(textarea);
+
+        if (copied) {
+          showToast(successMsg || '已复制到剪贴板');
+          return;
+        }
+      } catch (err) {
+        // 回退至 Clipboard API
+      }
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          showToast(successMsg || '已复制到剪贴板');
+        }).catch(() => {
+          showToast('复制失败，请手动选择复制');
+        });
+      } else {
+        showToast('复制失败，请手动选择复制');
+      }
+    }
+
+    /**
+     * 设置单个 Case 卡片的展开/收起状态
+     */
+    function setCaseState(id, isOpen) {
+      const btn = document.getElementById(`case-btn-${id}`);
+      const panel = document.getElementById(`case-panel-${id}`);
+      if (!btn || !panel) return;
+
+      const label = btn.querySelector('.case-toggle-label');
+      btn.setAttribute('aria-expanded', String(isOpen));
+      btn.classList.toggle('is-open-btn', isOpen);
+      panel.classList.toggle('is-open', isOpen);
+      if (label) {
+        label.textContent = isOpen ? '收起' : '展开';
+      }
+    }
+
+    /**
+     * 切换单个 Case 卡片并同步顶部双视角状态
+     */
+    function toggleCase(id) {
+      const panel = document.getElementById(`case-panel-${id}`);
+      if (!panel) return;
+      const willOpen = !panel.classList.contains('is-open');
+      setCaseState(id, willOpen);
+      syncModeButtons();
+    }
+
+    /**
+     * 根据当前卡片展开情况同步顶部「HR 速览 / 业务深挖」高亮态
+     */
+    function syncModeButtons() {
+      const allOpen = CASE_IDS.every((id) => {
+        const panel = document.getElementById(`case-panel-${id}`);
+        return panel && panel.classList.contains('is-open');
+      });
+      updateModeButtonStyles(allOpen ? 'deep' : 'hr');
+    }
+
+    /**
+     * 更新顶部双视角切换按钮样式
+     */
+    function updateModeButtonStyles(mode) {
+      const btnHr = document.getElementById('btn-mode-hr');
+      const btnDeep = document.getElementById('btn-mode-deep');
+      if (!btnHr || !btnDeep) return;
+
+      const activeClasses = ['bg-accent', 'text-white', 'shadow-sm'];
+      const inactiveClasses = ['text-ink-secondary', 'hover:text-ink'];
+
+      if (mode === 'deep') {
+        btnDeep.classList.add(...activeClasses);
+        btnDeep.classList.remove(...inactiveClasses);
+        btnDeep.setAttribute('aria-selected', 'true');
+
+        btnHr.classList.remove(...activeClasses);
+        btnHr.classList.add(...inactiveClasses);
+        btnHr.setAttribute('aria-selected', 'false');
+      } else {
+        btnHr.classList.add(...activeClasses);
+        btnHr.classList.remove(...inactiveClasses);
+        btnHr.setAttribute('aria-selected', 'true');
+
+        btnDeep.classList.remove(...activeClasses);
+        btnDeep.classList.add(...inactiveClasses);
+        btnDeep.setAttribute('aria-selected', 'false');
+      }
+    }
+
+    /**
+     * 顶部一键切换「HR 速览」与「业务深挖」
+     */
+    function setViewMode(mode) {
+      const isDeep = mode === 'deep';
+      CASE_IDS.forEach((id) => setCaseState(id, isDeep));
+      updateModeButtonStyles(mode);
+
+      if (isDeep) {
+        showToast('已切换至「业务深挖」，展开全部项目架构细节');
+        const casesSection = document.getElementById('cases');
+        if (casesSection) {
+          const rect = casesSection.getBoundingClientRect();
+          // 若当前不在项目区附近，平滑滚动引导至项目深挖区
+          if (rect.top > window.innerHeight * 0.6 || rect.bottom < 80) {
+            casesSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        }
+      } else {
+        showToast('已切换至「HR 速览」，收起项目展开项');
+      }
+    }
+
+    /**
+     * 监听滚动高亮顶部锚点导航
+     */
+    document.addEventListener('DOMContentLoaded', () => {
+      const navLinks = document.querySelectorAll('.nav-link');
+      const sectionIds = ['experience', 'capabilities', 'cases', 'education'];
+      const sections = sectionIds
+        .map((id) => document.getElementById(id))
+        .filter(Boolean);
+
+      if ('IntersectionObserver' in window && sections.length > 0) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                const id = entry.target.getAttribute('id');
+                navLinks.forEach((link) => {
+                  link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+                });
+              }
+            });
+          },
+          {
+            rootMargin: '-20% 0px -65% 0px',
+            threshold: 0,
+          }
+        );
+
+        sections.forEach((section) => observer.observe(section));
+      }
+    });
+  </script>
+</body>
+</html>
