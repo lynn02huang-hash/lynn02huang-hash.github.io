@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>黄玲儿 · 资深 AI 语音与智能硬件产品经理</title>
+  <meta name="description" content="黄玲儿在线简历：11年智能硬件语音与 AI 大模型产品经验，统筹语音与 AI 产品小组，主负责 AI 中枢、AI 记忆等核心模块；熟悉后端技术逻辑，擅长前端 AI 多模态人机交互设计，兼具项目管理经验与甲乙方双重视角。" />
+
+  <!-- 引入 Inter 与 Noto Sans SC 字体（带优雅系统回退） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- 安全初始化 Tailwind 配置（避免 CDN 未加载时抛出 ReferenceError） -->
+  <script>
+    function applyTailwindConfig() {
+      try {
+        if (typeof window !== 'undefined' && typeof window.tailwind !== 'undefined') {
+          window.tailwind.config = {
+            theme: {
+              extend: {
+                colors: {
+                  paper: '#FAF9F7',
+                  surface: '#FFFFFF',
+                  subtle: '#F5F5F3',
+                  badge: '#EFEFED',
+                  line: '#E6E6E3',
+                  ink: {
+                    DEFAULT: '#141413',
+                    secondary: '#4A4A48',
+                    muted: '#787873',
+                  },
+                  accent: '#18181B',
+                  emeraldDot: '#10B981',
+                },
+                fontFamily: {
+                  sans: [
+                    'Inter',
+                    '"Noto Sans SC"',
+                    '-apple-system',
+                    'BlinkMacSystemFont',
+                    '"PingFang SC"',
+                    '"Hiragino Sans GB"',
+                    '"Microsoft YaHei"',
+                    'sans-serif',
+                  ],
+                },
+              },
+            },
+          };
+        }
+      } catch (err) {
+        // 忽略配置异常，自动使用内置回退样式
+      }
+    }
+  </script>
+
+  <!-- 引入 Tailwind CSS（加载成功自动应用配置；若受网络限制则静默回退至内置样式） -->
+  <script src="https://cdn.tailwindcss.com" onload="applyTailwindConfig()"></script>
+
+  <style>
+    /* 内置回退样式层：仅在 Tailwind CDN 无法加载时生效，Tailwind 加载后自动由更高优先级覆盖 */
+    @layer fallback {
+      *, *::before, *::after { box-sizing: border-box; border: 0 solid #E6E6E3; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: Inter, "Noto Sans SC", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+        line-height: 1.75;
+      }
+      h1, h2, h3, p, ul { margin: 0; }
+      ul { padding-left: 1rem; }
+      a { color: inherit; text-decoration: none; }
+      button { font: inherit; color: inherit; background: transparent; cursor: pointer; padding: 0; }
+
+      .mx-auto { margin-left: auto; margin-right: auto; }
+      .max-w-\[880px\] { max-width: 880px; }
+      .max-w-\[740px\] { max-width: 740px; }
+      .w-full { width: 100%; }
+      .min-w-0 { min-width: 0; }
+      .flex-1 { flex: 1 1 0%; }
+      .shrink-0 { flex-shrink: 0; }
+      .h-14 { height: 3.5rem; }
+      .h-3\.5 { height: 0.875rem; }
+      .w-3\.5 { width: 0.875rem; }
+      .h-1\.5 { height: 0.375rem; }
+      .w-1\.5 { width: 0.375rem; }
+      .w-\[76px\] { width: 76px; }
+      .h-\[96px\] { height: 96px; }
+      .h-full { height: 100%; }
+      .h-5 { height: 1.25rem; }
+      .w-5 { width: 1.25rem; }
+
+      .flex { display: flex; }
+      .inline-flex { display: inline-flex; }
+      .grid { display: grid; }
+      .hidden { display: none; }
+      .flex-col { flex-direction: column; }
+      .flex-wrap { flex-wrap: wrap; }
+      .items-center { align-items: center; }
+      .items-start { align-items: flex-start; }
+      .items-baseline { align-items: baseline; }
+      .justify-center { justify-content: center; }
+      .justify-between { justify-content: space-between; }
+      .grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+      .grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+      .gap-1 { gap: 0.25rem; }
+      .gap-1\.5 { gap: 0.375rem; }
+      .gap-2 { gap: 0.5rem; }
+      .gap-2\.5 { gap: 0.625rem; }
+      .gap-3\.5 { gap: 0.875rem; }
+      .gap-4 { gap: 1rem; }
+      .gap-6 { gap: 1.5rem; }
+      .gap-x-2 { column-gap: 0.5rem; }
+      .gap-y-1 { row-gap: 0.25rem; }
+
+      .space-y-2 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.5rem; }
+      .space-y-3\.5 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.875rem; }
+      .space-y-4 > :not([hidden]) ~ :not([hidden]) { margin-top: 1rem; }
+      .space-y-8 > :not([hidden]) ~ :not([hidden]) { margin-top: 2rem; }
+
+      .p-0\.5 { padding: 0.125rem; }
+      .p-4 { padding: 1rem; }
+      .p-5 { padding: 1.25rem; }
+      .px-2 { padding-left: 0.5rem; padding-right: 0.5rem; }
+      .px-2\.5 { padding-left: 0.625rem; padding-right: 0.625rem; }
+      .px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
+      .px-4 { padding-left: 1rem; padding-right: 1rem; }
+      .px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
+      .py-0\.5 { padding-top: 0.125rem; padding-bottom: 0.125rem; }
+      .py-1 { padding-top: 0.25rem; padding-bottom: 0.25rem; }
+      .py-1\.5 { padding-top: 0.375rem; padding-bottom: 0.375rem; }
+      .py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+      .py-5 { padding-top: 1.25rem; padding-bottom: 1.25rem; }
+      .pt-8 { padding-top: 2rem; }
+      .pt-10 { padding-top: 2.5rem; }
+      .pb-3 { padding-bottom: 0.75rem; }
+      .pb-20 { padding-bottom: 5rem; }
+      .pl-4 { padding-left: 1rem; }
+
+      .mt-0\.5 { margin-top: 0.125rem; }
+      .mt-1 { margin-top: 0.25rem; }
+      .mb-1 { margin-bottom: 0.25rem; }
+      .mb-1\.5 { margin-bottom: 0.375rem; }
+      .mb-2 { margin-bottom: 0.5rem; }
+      .mb-2\.5 { margin-bottom: 0.625rem; }
+      .mb-3 { margin-bottom: 0.75rem; }
+      .mb-5 { margin-bottom: 1.25rem; }
+      .mb-6 { margin-bottom: 1.5rem; }
+      .mb-8 { margin-bottom: 2rem; }
+      .mb-14 { margin-bottom: 3.5rem; }
+      .scroll-mt-20 { scroll-margin-top: 5rem; }
+
+      .sticky { position: sticky; }
+      .relative { position: relative; }
+      .absolute { position: absolute; }
+      .fixed { position: fixed; }
+      .inset-0 { inset: 0; }
+      .top-0 { top: 0; }
+      .bottom-6 { bottom: 1.5rem; }
+      .left-1\/2 { left: 50%; }
+      .z-40 { z-index: 40; }
+      .z-50 { z-index: 50; }
+
+      .text-left { text-align: left; }
+      .text-center { text-align: center; }
+      .font-normal { font-weight: 400; }
+      .font-medium { font-weight: 500; }
+      .font-semibold { font-weight: 600; }
+      .text-\[11px\] { font-size: 11px; }
+      .text-\[11\.5px\] { font-size: 11.5px; }
+      .text-xs { font-size: 0.75rem; line-height: 1rem; }
+      .text-\[13px\] { font-size: 13px; }
+      .text-\[13\.5px\] { font-size: 13.5px; }
+      .text-sm { font-size: 0.875rem; line-height: 1.25rem; }
+      .text-\[14px\] { font-size: 14px; }
+      .text-\[15px\] { font-size: 15px; }
+      .text-base { font-size: 1rem; line-height: 1.5rem; }
+      .text-xl { font-size: 1.25rem; line-height: 1.75rem; }
+      .text-3xl { font-size: 1.875rem; line-height: 2.25rem; }
+      .leading-snug { line-height: 1.375; }
+      .leading-\[1\.7\] { line-height: 1.7; }
+      .leading-\[1\.75\] { line-height: 1.75; }
+      .leading-\[1\.8\] { line-height: 1.8; }
+      .tracking-tight { letter-spacing: -0.025em; }
+      .list-disc { list-style-type: disc; }
+
+      .bg-paper\/90 { background-color: rgba(250, 249, 247, 0.9); }
+      .bg-surface { background-color: #FFFFFF; }
+      .bg-subtle { background-color: #F5F5F3; }
+      .bg-subtle\/50 { background-color: rgba(245, 245, 243, 0.5); }
+      .bg-badge { background-color: #EFEFED; }
+      .bg-accent { background-color: #18181B; }
+      .bg-emeraldDot { background-color: #10B981; }
+
+      .text-ink { color: #141413; }
+      .text-ink-secondary { color: #4A4A48; }
+      .text-ink-muted { color: #787873; }
+      .text-line { color: #E6E6E3; }
+      .text-white { color: #FFFFFF; }
+
+      .border { border-width: 1px; }
+      .border-t { border-top-width: 1px; }
+      .border-b { border-bottom-width: 1px; }
+      .border-line { border-color: #E6E6E3; }
+      .border-line\/70 { border-color: rgba(230, 230, 227, 0.7); }
+
+      .divide-x > :not([hidden]) ~ :not([hidden]) { border-left-width: 1px; }
+      .divide-y > :not([hidden]) ~ :not([hidden]) { border-top-width: 1px; }
+      .divide-line > :not([hidden]) ~ :not([hidden]) { border-color: #E6E6E3; }
+
+      .rounded-md { border-radius: 0.375rem; }
+      .rounded-lg { border-radius: 0.5rem; }
+      .rounded-xl { border-radius: 0.75rem; }
+      .rounded-full { border-radius: 9999px; }
+
+      .shadow-sm { box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); }
+      .shadow-lg { box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1); }
+      .backdrop-blur-md { backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+      .overflow-hidden { overflow: hidden; }
+      .object-cover { object-fit: cover; }
+      .object-top { object-position: top; }
+      .opacity-0 { opacity: 0; }
+      .opacity-100 { opacity: 1; }
+      .cursor-pointer { cursor: pointer; }
+      .select-none { user-select: none; }
+      .transition-all { transition: all 0.15s ease; }
+      .transition-colors { transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease; }
+      .transition-opacity { transition: opacity 0.15s ease; }
+      .hover\:text-ink:hover { color: #141413; }
+      .hover\:border-ink-muted:hover { border-color: #787873; }
+      .hover\:border-ink-muted\/60:hover { border-color: rgba(120, 120, 115, 0.6); }
+
+      @media (min-width: 640px) {
+        .sm\:inline { display: inline; }
+        .sm\:flex-row { flex-direction: row; }
+        .sm\:items-center { align-items: center; }
+        .sm\:items-baseline { align-items: baseline; }
+        .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .sm\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+        .sm\:divide-y-0 > :not([hidden]) ~ :not([hidden]) { border-top-width: 0; }
+        .sm\:gap-2\.5 { gap: 0.625rem; }
+        .sm\:gap-4 { gap: 1rem; }
+        .sm\:gap-8 { gap: 2rem; }
+        .sm\:w-\[96px\] { width: 96px; }
+        .sm\:h-\[120px\] { height: 120px; }
+        .sm\:p-5 { padding: 1.25rem; }
+        .sm\:p-6 { padding: 1.5rem; }
+        .sm\:px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+        .sm\:pt-14 { padding-top: 3.5rem; }
+        .sm\:mb-16 { margin-bottom: 4rem; }
+        .sm\:text-sm { font-size: 0.875rem; line-height: 1.25rem; }
+        .sm\:text-\[17px\] { font-size: 17px; }
+        .sm\:text-lg { font-size: 1.125rem; line-height: 1.75rem; }
+        .sm\:text-2xl { font-size: 1.5rem; line-height: 2rem; }
+        .sm\:text-4xl { font-size: 2.25rem; line-height: 2.5rem; }
+      }
+
+      @media (min-width: 768px) {
+        .md\:flex { display: flex; }
+        .md\:inline { display: inline; }
+        .md\:grid-cols-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+        .md\:col-span-4 { grid-column: span 4 / span 4; }
+        .md\:col-span-8 { grid-column: span 8 / span 8; }
+        .md\:gap-6 { gap: 1.5rem; }
+      }
+    }
+
+    /* 基础排版与抗锯齿优化 */
+    body {
+      background-color: #FAF9F7;
+      color: #141413;
+      font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* 手风琴平滑展开动画（基于 CSS Grid 过渡，无需固定高度） */
+    .accordion-wrapper {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.32s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+    .accordion-wrapper.is-open {
+      grid-template-rows: 1fr;
+    }
+    .accordion-inner {
+      overflow: hidden;
+    }
+
+    /* 箭头图标旋转 */
+    .chevron-icon {
+      transition: transform 0.28s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+    .is-open-btn .chevron-icon {
+      transform: rotate(180deg);
+    }
+
+    /* 导航激活态下划线指示 */
+    .nav-link {
+      position: relative;
+      transition: color 0.2s ease;
+    }
+    .nav-link.active {
+      color: #141413;
+      font-weight: 500;
+    }
+    .nav-link.active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -4px;
+      height: 1.5px;
+      background-color: #18181B;
+      border-radius: 1px;
+    }
+
+    /* Toast 轻量提示动画 */
+    #toast {
+      transform: translate(-50%, 16px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    #toast.show {
+      transform: translate(-50%, 0);
+      opacity: 1;
+    }
+
+    /* 打印与导出 PDF 专属样式 */
+    @media print {
+      @page {
+        margin: 14mm 15mm;
+        size: A4 portrait;
+      }
+      body {
+        background-color: #FFFFFF !important;
+        color: #141413 !important;
+        font-size: 12px !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      /* 未上传照片时，打印/导出 PDF 自动隐藏空白占位框 */
+      .photo-empty {
+        display: none !important;
+      }
+      .print-container {
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      /* 打印时强制展开全部深度项目 */
+      .accordion-wrapper {
+        grid-template-rows: 1fr !important;
+      }
+      .case-card,
+      .capability-card,
+      .metric-grid {
+        break-inside: avoid;
+        page-break-inside: avoid;
+        background-color: #FFFFFF !important;
+        border-color: #D4D4D0 !important;
+      }
+      section {
+        margin-bottom: 20px !important;
+      }
+    }
+  </style>
+</head>
+<body class="font-sans leading-[1.75] selection:bg-accent selection:text-white">
+
+  <!-- ==================== 顶部极简吸顶导航 ==================== -->
+  <header class="no-print sticky top-0 z-40 border-b border-line bg-paper/90 backdrop-blur-md">
+    <div class="mx-auto flex h-14 max-w-[880px] items-center justify-between px-4 sm:px-6">
+      <!-- 左侧品牌标识 -->
+      <a href="#top" class="flex items-center gap-2 text-sm tracking-tight text-ink hover:opacity-80 transition-opacity shrink-0">
+        <span class="font-semibold">黄玲儿</span>
+        <span class="text-line select-none">/</span>
+        <span class="text-ink-muted text-xs sm:text-sm">AI 语音产品经理</span>
+      </a>
+
+      <!-- 中间锚点导航（仅桌面端显示） -->
+      <nav aria-label="页面导航" class="hidden md:flex items-center gap-6 text-[13px] text-ink-muted">
+        <a href="#experience" class="nav-link hover:text-ink py-1">工作履历</a>
+        <a href="#capabilities" class="nav-link hover:text-ink py-1">核心能力</a>
+        <a href="#cases" class="nav-link hover:text-ink py-1">项目深挖</a>
+        <a href="#education" class="nav-link hover:text-ink py-1">教育资质</a>
+      </nav>
+
+      <!-- 右侧交互控件：双视角切换 + 打印/PDF -->
+      <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+        <!-- 双视角分段控件 -->
+        <div role="tablist" aria-label="阅读视角切换" class="inline-flex items-center rounded-lg border border-line bg-subtle p-0.5 text-xs">
+          <button
+            id="btn-mode-hr"
+            type="button"
+            role="tab"
+            aria-selected="true"
+            onclick="setViewMode('hr')"
+            class="rounded-md px-2.5 py-1 font-medium transition-all bg-accent text-white shadow-sm"
+          >
+            HR 速览
+          </button>
+          <button
+            id="btn-mode-deep"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            onclick="setViewMode('deep')"
+            class="rounded-md px-2.5 py-1 font-medium transition-all text-ink-secondary hover:text-ink"
+          >
+            业务深挖
+          </button>
+        </div>
+
+        <!-- 打印 / 存为 PDF 按钮 -->
+        <button
+          type="button"
+          onclick="window.print()"
+          title="打印或导出为 PDF"
+          class="inline-flex items-center gap-1.5 rounded-lg border border-line bg-surface px-2.5 py-1.5 text-xs font-medium text-ink-secondary hover:border-ink-muted hover:text-ink transition-colors"
+        >
+          <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v8H6v-8z" />
+          </svg>
+          <span class="hidden sm:inline">存为 PDF</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 主内容容器 ==================== -->
+  <main id="top" class="print-container mx-auto max-w-[880px] px-4 pt-10 pb-20 sm:px-6 sm:pt-14">
+
+    <!-- ==================== 模块一：Hero 首屏定位区 ==================== -->
+    <section class="mb-14 sm:mb-16">
+      <!-- 顶部主视觉行：左侧身份定位 + 右侧克制职业照位 -->
+      <div class="mb-5 flex items-center justify-between gap-4 sm:gap-8">
+        <div class="min-w-0 flex-1">
+          <!-- 姓名与核心定位 -->
+          <div>
+            <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight text-ink mb-2">
+              黄玲儿
+            </h1>
+            <p class="text-base sm:text-lg font-medium text-ink-secondary tracking-tight">
+              资深 AI 语音与智能硬件产品经理
+            </p>
+          </div>
+        </div>
+
+        <!-- 职业照容器：部署时将照片命名为 avatar.jpg 放至同目录即可自动加载；预览时支持点击本地选图 -->
+        <div
+          id="photo-frame"
+          onclick="triggerPhotoPicker()"
+          title="点击选择本地职业照预览效果"
+          class="photo-empty group relative w-[76px] h-[96px] sm:w-[96px] sm:h-[120px] shrink-0 overflow-hidden rounded-xl border border-line bg-subtle cursor-pointer transition-colors hover:border-ink-muted"
+        >
+          <!-- 实际照片（默认尝试加载同目录 avatar.jpg，未找到则静默保持占位态） -->
+          <img
+            id="profile-photo"
+            src="./avatar.jpg"
+            alt="黄玲儿职业照"
+            onload="handlePhotoLoad()"
+            onerror="handlePhotoError()"
+            class="absolute inset-0 h-full w-full object-cover object-top opacity-0 transition-opacity"
+          />
+
+          <!-- 无照片时的极简占位提示 -->
+          <div
+            id="photo-placeholder"
+            class="flex h-full w-full flex-col items-center justify-center gap-1 p-2 text-center text-ink-muted"
+          >
+            <svg class="h-5 w-5 text-ink-muted" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" />
+            </svg>
+            <span class="text-[11px] font-medium leading-snug">点击预览<br />职业照</span>
+          </div>
+
+          <!-- 悬停更换提示（打印时自动隐藏） -->
+          <div
+            id="photo-hover-tip"
+            class="no-print absolute inset-0 hidden items-center justify-center bg-accent/55 text-[11px] font-medium text-white opacity-0 transition-opacity group-hover:opacity-100"
+          >
+            更换预览
+          </div>
+
+          <input
+            id="photo-input"
+            type="file"
+            accept="image/*"
+            onchange="handlePhotoUpload(event)"
+            class="hidden"
+          />
+        </div>
+      </div>
+
+      <!-- 精炼个人定位摘要 -->
+      <p class="mb-6 max-w-[740px] text-[15px] leading-[1.8] text-ink-secondary">
+        深耕智能硬件语音助手与 AI 大模型落地 11 年，目前统筹 6–7 人语音与 AI 产品小组，主负责 AI 中枢、AI 记忆等核心模块，并有海外语音业务 0–1 筹建经验。既熟悉后端技术框架与实现逻辑，也擅长前端 AI 多模态人机交互设计；兼具项目管理经验与甲乙方双重视角，擅长调动并协同研发交付团队，逻辑清晰、善于拆解复杂问题，英语能力突出。
+      </p>
+
+      <!-- 联系方式与语言资质栏 -->
+      <div class="mb-8 flex flex-wrap items-center gap-2.5 text-[13px]">
+        <!-- 手机（点击复制） -->
+        <button
+          type="button"
+          onclick="copyText('13650962928', '已复制手机号：13650962928')"
+          class="group inline-flex items-center gap-2 rounded-lg border border-line bg-surface px-3 py-1.5 text-ink hover:border-ink-muted transition-colors tabular-nums"
+          title="点击复制手机号"
+        >
+          <svg class="h-3.5 w-3.5 text-ink-muted group-hover:text-ink transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+          </svg>
+          <span class="font-medium">136 5096 2928</span>
+          <span class="no-print text-[11px] text-ink-muted group-hover:text-ink">复制</span>
+        </button>
+
+        <!-- 邮箱（点击复制） -->
+        <button
+          type="button"
+          onclick="copyText('linger.huang@qq.com', '已复制邮箱：linger.huang@qq.com')"
+          class="group inline-flex items-center gap-2 rounded-lg border border-line bg-surface px-3 py-1.5 text-ink hover:border-ink-muted transition-colors"
+          title="点击复制邮箱"
+        >
+          <svg class="h-3.5 w-3.5 text-ink-muted group-hover:text-ink transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+          </svg>
+          <span class="font-medium">linger.huang@qq.com</span>
+          <span class="no-print text-[11px] text-ink-muted group-hover:text-ink">复制</span>
+        </button>
+
+        <!-- 语言资质标签 -->
+        <div class="inline-flex items-center gap-1.5 rounded-lg bg-badge px-3 py-1.5 text-ink-secondary">
+          <span>英语专业八级 (TEM-8)</span>
+          <span class="text-ink-muted">·</span>
+          <span>普通话二级甲等</span>
+        </div>
+      </div>
+
+      <!-- 4 栏核心战绩指标条 -->
+      <div class="metric-grid grid grid-cols-2 sm:grid-cols-4 overflow-hidden rounded-xl border border-line bg-surface divide-y sm:divide-y-0 divide-x divide-line">
+        <div class="p-4 sm:p-5">
+          <div class="text-xl sm:text-2xl font-semibold tracking-tight text-ink tabular-nums">11 年</div>
+          <div class="mt-1 text-xs text-ink-muted leading-snug">语音交互与 AI 硬件产品深耕</div>
+        </div>
+        <div class="p-4 sm:p-5">
+          <div class="text-xl sm:text-2xl font-semibold tracking-tight text-ink tabular-nums">1000 万+</div>
+          <div class="mt-1 text-xs text-ink-muted leading-snug">车载语音累计激活 · 日活 &gt;12%</div>
+        </div>
+        <div class="p-4 sm:p-5">
+          <div class="text-xl sm:text-2xl font-semibold tracking-tight text-ink tabular-nums">0 → 1</div>
+          <div class="mt-1 text-xs text-ink-muted leading-snug">自研交付体系搭建与海外业务起步</div>
+        </div>
+        <div class="p-4 sm:p-5">
+          <div class="text-xl sm:text-2xl font-semibold tracking-tight text-ink">甲乙双视角</div>
+          <div class="mt-1 text-xs text-ink-muted leading-snug">兼具方案商与主机厂项目交付经验</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 模块二：完整工作履历（前置建立信任锚点） ==================== -->
+    <section id="experience" class="scroll-mt-20 mb-14 sm:mb-16">
+      <div class="mb-6 flex items-baseline justify-between border-b border-line pb-3">
+        <h2 class="text-base sm:text-lg font-semibold tracking-tight text-ink">工作履历</h2>
+        <span class="text-xs text-ink-muted">Work Experience</span>
+      </div>
+
+      <div class="space-y-8">
+        <!-- 东风日产 -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-6">
+          <div class="md:col-span-4">
+            <div class="text-xs font-medium text-ink-muted tabular-nums mb-1">2021.08 – 至今</div>
+            <h3 class="text-[15px] font-semibold text-ink leading-snug">
+              东风汽车有限公司<br class="hidden md:inline" />东风日产乘用车公司
+            </h3>
+          </div>
+          <div class="md:col-span-8">
+            <div class="mb-2.5 text-sm font-medium text-ink">
+              AI 产品经理 <span class="text-ink-muted font-normal">· 语音与 AI 产品组长</span>
+            </div>
+            <ul class="space-y-2 text-[14px] leading-[1.75] text-ink-secondary list-disc pl-4 marker:text-ink-muted/60">
+              <li>担任语音与 AI 产品组长，统筹组内 6–7 名产品的业务规划、方案评审与研发交付（覆盖日产、启辰车型车载语音助手、多模交互与 AI 大模型落地），参与从 0 到 1 搭建语音自研交付体系。</li>
+              <li>主负责 AI 中枢、AI 记忆等核心模块的业务场景定义、供应商技术方案评审与量产落地，推进先行技术调研、开发验证与项目导入，加速新技术落地。</li>
+              <li>负责车载语音模块基础埋点规划与日常数据分析，结合用户反馈定位唤不醒、不理解等高频痛点，协同测评团队制定验收标准并推动体验与模型迭代。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="border-t border-line/70"></div>
+
+        <!-- 思必驰 -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-6">
+          <div class="md:col-span-4">
+            <div class="text-xs font-medium text-ink-muted tabular-nums mb-1">2016.03 – 2021.05</div>
+            <h3 class="text-[15px] font-semibold text-ink leading-snug">
+              思必驰科技股份有限公司
+            </h3>
+          </div>
+          <div class="md:col-span-8">
+            <div class="mb-2.5 text-sm font-medium text-ink">
+              产品经理 <span class="text-ink-muted font-normal">· 兼任海外语音产品线负责人（起步期）</span>
+            </div>
+            <ul class="space-y-2 text-[14px] leading-[1.75] text-ink-secondary list-disc pl-4 marker:text-ink-muted/60">
+              <li>负责车载中文语音助手规划、落地、迭代、商业化与运营，打造事业部主力营收方案，实现激活超千万、日活 &gt;12%。</li>
+              <li>后期（约半年）兼任海外语音产品线负责人，负责业务线早期筹建、总体规划与项目对接，推动首批基础海外语音方案完成 0–1 落地。</li>
+              <li>服务上汽、比亚迪、五十铃、奇瑞、顺丰及多家知名互联网汽车厂商与方案商，获客户高度评价。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 模块三：核心能力四象限 ==================== -->
+    <section id="capabilities" class="scroll-mt-20 mb-14 sm:mb-16">
+      <div class="mb-5 flex items-baseline justify-between border-b border-line pb-3">
+        <h2 class="text-base sm:text-lg font-semibold tracking-tight text-ink">核心能力</h2>
+        <span class="text-xs text-ink-muted">Core Competencies</span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4">
+        <!-- 01 -->
+        <article class="capability-card rounded-xl border border-line bg-surface p-5">
+          <div class="mb-2 flex items-center gap-2">
+            <span class="text-xs font-medium text-ink-muted tabular-nums">01</span>
+            <h3 class="text-[15px] font-semibold text-ink">下一代 AI 人机交互定义</h3>
+          </div>
+          <p class="text-[13.5px] leading-[1.7] text-ink-secondary">
+            推进指令式语音向大模型驱动的主动式、多模态交互演进；覆盖 AI 中枢、AI 记忆、端到端语音交互、Multi-Agent 任务编排，以及状态可视化与生成式界面（HMI）设计。
+          </p>
+        </article>
+
+        <!-- 02 -->
+        <article class="capability-card rounded-xl border border-line bg-surface p-5">
+          <div class="mb-2 flex items-center gap-2">
+            <span class="text-xs font-medium text-ink-muted tabular-nums">02</span>
+            <h3 class="text-[15px] font-semibold text-ink">端云大模型与硬件工程落地</h3>
+          </div>
+          <p class="text-[13.5px] leading-[1.7] text-ink-secondary">
+            熟悉语音底层技术框架、实现原理与端云协同架构，深度参与研发全过程，能与算法、模型及端侧平台团队紧密配合，将前沿技术验证（PoC）高效推进至量产交付。
+          </p>
+        </article>
+
+        <!-- 03 -->
+        <article class="capability-card rounded-xl border border-line bg-surface p-5">
+          <div class="mb-2 flex items-center gap-2">
+            <span class="text-xs font-medium text-ink-muted tabular-nums">03</span>
+            <h3 class="text-[15px] font-semibold text-ink">痛点归因与语音体验验收</h3>
+          </div>
+          <p class="text-[13.5px] leading-[1.7] text-ink-secondary">
+            具备车载语音模块基础埋点规划与数据分析能力，善于结合用户反馈定位唤不醒、不理解等高频痛点并推动模型优化；能协同测评团队参考历史基准、行业竞品与跨行业体验制定供应商验收标准。
+          </p>
+        </article>
+
+        <!-- 04 -->
+        <article class="capability-card rounded-xl border border-line bg-surface p-5">
+          <div class="mb-2 flex items-center gap-2">
+            <span class="text-xs font-medium text-ink-muted tabular-nums">04</span>
+            <h3 class="text-[15px] font-semibold text-ink">国际视野与跨团队协同交付</h3>
+          </div>
+          <p class="text-[13.5px] leading-[1.7] text-ink-secondary">
+            英语专业八级，具备海外语音业务早期筹建与基础方案 0–1 落地经验；兼具项目管理经验，擅长调动和协同算法、模型、工程及内外部研发交付团队推进项目落地。
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== 模块四：深度项目复盘 ==================== -->
+    <section id="cases" class="scroll-mt-20 mb-14 sm:mb-16">
+      <div class="mb-5 flex flex-col sm:flex-row sm:items-baseline justify-between gap-1.5 border-b border-line pb-3">
+        <div class="flex items-baseline gap-2.5">
+          <h2 class="text-base sm:text-lg font-semibold tracking-tight text-ink">深度项目复盘</h2>
+          <span class="text-xs text-ink-muted">Selected Case Studies</span>
+        </div>
+        <p class="no-print text-xs text-ink-muted">
+          点击卡片查看架构与交付细节，或在顶部一键切换「业务深挖」
+        </p>
+      </div>
+
+      <div class="space-y-4">
+        <!-- Case 01 -->
+        <article class="case-card rounded-xl border border-line bg-surface transition-colors hover:border-ink-muted/60">
+          <button
+            type="button"
+            id="case-btn-1"
+            aria-expanded="false"
+            aria-controls="case-panel-1"
+            onclick="toggleCase(1)"
+            class="w-full text-left p-5 sm:p-6 focus:outline-none"
+          >
+            <div class="flex items-start justify-between gap-4">
+              <div class="min-w-0 flex-1">
+                <div class="mb-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-ink-muted">
+                  <span class="font-semibold text-ink tabular-nums">CASE 01</span>
+                  <span>·</span>
+                  <span>东风日产 · 语音与 AI 产品组长</span>
+                  <span>·</span>
+                  <span class="tabular-nums">2021.08 – 至今</span>
+                </div>
+                <h3 class="text-base sm:text-[17px] font-semibold text-ink leading-snug mb-2.5">
+                  智能硬件大模型语音演进：AI 中枢体验权衡与 AI 记忆边界定义
+                </h3>
+                <!-- 标签 -->
+                <div class="mb-3 flex flex-wrap gap-1.5">
+                  <span class="rounded-md bg-badge px-2 py-0.5 text-[11.5px] font-medium text-ink-secondary">AI 中枢</span>
+                  <span class="rounded-md bg-badge px-2 py-0.5 text-[11.5px] font-medium text-ink-secondary">AI 记忆</span>
+                  <span class="rounded-md bg-badge px-2 py-0.5 text-[11.5px] font-medium text-ink-secondary">快慢分流与成本权衡</span>
+                  <span class="rounded-md bg-badge px-2 py-0.5 text-[11.5px] font-medium text-ink-secondary">两段式异步反馈</span>
+                  <span class="rounded-md bg-badge px-2 py-0.5 text-[11.5px] font-medium text-ink-secondary">隐私与系统边界</span>
+                </div>
+                <!-- 精简摘要 -->
+                <p class="text-[14px] leading-[1.75] text-ink-secondary">
+                  作为语音与 AI 产品组长，统筹 6–7 人小组推进日产与启辰车型的车载语音与大模型演进；围绕 AI 中枢、AI 记忆等核心模块，主导业务场景定义、供应商技术方案评审与量产落地，在智能化、成本、响应速度与用户隐私之间建立清晰的产品边界。
+                </p>
+              </div>
+              <!-- 展开/收起按钮提示 -->
+              <div class="no-print flex shrink-0 items-center gap-1 rounded-lg border border-line bg-subtle px-2.5 py-1.5 text-xs font-medium text-ink-secondary mt-0.5">
+                <span class="case-toggle-label">展开</span>
+                <svg class="chevron-icon h-3.5 w-3.5 text-ink-muted" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </div>
+            </div>
+          </button>
+
+          <!-- 展开详情 -->
+          <div id="case-panel-1" class="accordion-wrapper">
+            <div class="accordion-inner">
+              <div class="border-t border-line bg-subtle/50 px-5 py-5 sm:px-6 space-y-3.5 text-[13.5px] leading-[1.75] text-ink-secondary">
+                <div>
+                  <span class="font-semibold text-ink">智能化与成本权衡（AI 中枢分流与需求克制）：</span>
+                  面向供应商技术方案与端云成本预算，确立「高频快出 + 长尾大模型」的分流策略——将车控、导航发起与控制、音乐点播及控制等最高频技能保留在快出链路，仅把传统技能无法承接的复杂表达与闲聊百科交由大模型处理；结合驾驶实用性与投入产出比，主动后置了“一句话 10 个意图”、面向用户完整展示 AI 思考过程等高成本炫技场景。
+                </div>
+                <div>
+                  <span class="font-semibold text-ink">准确与响应速度平衡（前端多模兜底设计）：</span>
+                  按场景分级制定延迟与准确标准：疑难问答优先保证准确、容忍适度延迟，车身及车机控制则严格保障高实时性。针对耗时较长的推理链路，在语音播报与界面端配套信息说明和过渡状态，建立清晰的用户心理预期；针对需等待车身信号回传才能确认状态的车控场景，设计「先语音确认指令接收 + 后补充最终执行结果」的两段式异步反馈，消除等待焦虑与交互不确定性。
+                </div>
+                <div>
+                  <span class="font-semibold text-ink">AI 记忆边界与隐私克制：</span>
+                  在评审供应商 AI 记忆方案并定义业务场景时，明确「隐私底线」与「系统解耦」两项原则——果断砍掉未唤醒状态下借助车内摄像头无感监测出行规律（如监测周末双人出行并在规律变化时主动询问或推荐）等易引发隐私反感的越界场景；同时厘清系统职责边界，将驾驶路线偏好等垂直习惯留给导航 App 原生沉淀，避免 AI 记忆系统职责泛化。
+                </div>
+                <div>
+                  <span class="font-semibold text-ink">协同交付与沉淀：</span>
+                  参与从 0 到 1 搭建语音自研交付体系，深度联动供应商研发与内部工程团队对齐业务场景与技术实现，推动多项先行验证成果顺利导入量产车型，沉淀出适配复杂硬件环境的 AI 交互评审与落地范式。
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Case 02 -->
+        <article class="case-card rounded-xl border border-line bg-surface transition-colors hover:border-ink-muted/60">
+          <button
+            type="button"
+            id="case-btn-2"
+            aria-expanded="false"
+            aria-controls="case-panel-2"
+            onclick="toggleCase(2)"
+            class="w-full text-left p-5 sm:p-6 focus:outline-none"
+          >
+            <div class="flex items-start justify-between gap-4">
+              <div class="min-w-0 flex-1">
+                <div class="mb-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-ink-muted">
+                  <span class="font-semibold text-ink tabular-nums">CASE 02</span>
+                  <span>·</span>
+                  <span>东风日产 · 语音与 AI 产品组长</span>
+                  <span>·</span>
+                  <span class="tabular-nums">2021.08 – 至今</span>
+                </div>
+                <h3 class="text-base sm:text-[17px] font-semibold text-ink leading-snug mb-2.5">
+                  语音高频痛点治理：低置信度回流优化与验收标准制定
+                </h3>
+                <div class="mb-3 flex flex-wrap gap-1.5">
+                  <span class="rounded-md bg-badge px-2 py-0.5 text-[11.5px] font-medium text-ink-secondary">唤醒优化</span>
+                  <span class="rounded-md bg-badge px-2 py-0.5 text-[11.5px] font-medium text-ink-secondary">低置信度回流</span>
+                  <span class="rounded-md bg-badge px-2 py-0.5 text-[11.5px] font-medium text-ink-secondary">基础埋点分析</span>
+                  <span class="rounded-md bg-badge px-2 py-0.5 text-[11.5px] font-medium text-ink-secondary">验收标准制定</span>
+                </div>
+                <p class="text-[14px] leading-[1.75] text-ink-secondary">
+                  依托车载语音模块基础埋点与用户反馈，聚焦「唤不醒、不理解」两大最高频痛点，区分软硬件边界并推动软件侧唤醒模型优化；同时协同独立测评团队制定供应商验收标准，为量产体验把关。
+                </p>
+              </div>
+              <div class="no-print flex shrink-0 items-center gap-1 rounded-lg border border-line bg-subtle px-2.5 py-1.5 text-xs font-medium text-ink-secondary mt-0.5">
+                <span class="case-toggle-label">展开</span>
+                <svg class="chevron-icon h-3.5 w-3.5 text-ink-muted" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </div>
+            </div>
+          </button>
+
+          <div id="case-panel-2" class="accordion-wrapper">
+            <div class="accordion-inner">
+              <div class="border-t border-line bg-subtle/50 px-5 py-5 sm:px-6 space-y-3.5 text-[13.5px] leading-[1.75] text-ink-secondary">
+                <div>
+                  <span class="font-semibold text-ink">核心痛点与埋点排障：</span>
+                  梳理车载语音模块基础埋点并结合用户反馈，定位出「语音唤不醒」与「语音不理解」两类最高频痛点；主动区分硬件限制与软件可干预边界，聚焦软件侧可闭环问题定向推进优化。
+                </div>
+                <div>
+                  <span class="font-semibold text-ink">唤醒模型优化（低置信度回流）：</span>
+                  针对“难唤醒”用户场景，发现其在模型侧并非完全无响应，而是落在低于常规唤醒阈值的低置信度区间。根据实测结果设计该阈值区间的录音上报回流机制，后期在云端批量捞取对应音频数据，用于唤醒模型的定向迭代优化。
+                </div>
+                <div>
+                  <span class="font-semibold text-ink">协同共建供应商验收标准：</span>
+                  版本评测由独立测评部门承接，为弥补其对产品方案与行业信息了解不足的问题，由产品侧牵头或协同制定验收要求；标准主要源自三方面——对照过往同类场景的历史验收基准、对齐行业竞品及跨行业类似产品的实际体验水准，以及条件允许下的自行摸底测试，据此向供应商提出同等水平交付要求。
+                </div>
+                <div>
+                  <span class="font-semibold text-ink">实践价值：</span>
+                  将基础数据排查、模型回流调优与跨团队体验把关串联为务实闭环，既有效改善一线用户高频痛点，也为供应商版本准入建立了可落地的体验标尺。
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Case 03 -->
+        <article class="case-card rounded-xl border border-line bg-surface transition-colors hover:border-ink-muted/60">
+          <button
+            type="button"
+            id="case-btn-3"
+            aria-expanded="false"
+            aria-controls="case-panel-3"
+            onclick="toggleCase(3)"
+            class="w-full text-left p-5 sm:p-6 focus:outline-none"
+          >
+            <div class="flex items-start justify-between gap-4">
+              <div class="min-w-0 flex-1">
+                <div class="mb-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-ink-muted">
+                  <span class="font-semibold text-ink tabular-nums">CASE 03</span>
+                  <span>·</span>
+                  <span>思必驰科技 · 产品经理 / 后期兼任海外产品线负责人</span>
+                  <span>·</span>
+                  <span class="tabular-nums">2016.03 – 2021.05</span>
+                </div>
+                <h3 class="text-base sm:text-[17px] font-semibold text-ink leading-snug mb-2.5">
+                  千万级中文语音助手商业化 &amp; 海外语音业务 0–1 起步
+                </h3>
+                <div class="mb-3 flex flex-wrap gap-1.5">
+                  <span class="rounded-md bg-badge px-2 py-0.5 text-[11.5px] font-medium text-ink-secondary">激活超千万</span>
+                  <span class="rounded-md bg-badge px-2 py-0.5 text-[11.5px] font-medium text-ink-secondary">日活 &gt;12%</span>
+                  <span class="rounded-md bg-badge px-2 py-0.5 text-[11.5px] font-medium text-ink-secondary">海外 0-1 起步</span>
+                  <span class="rounded-md bg-badge px-2 py-0.5 text-[11.5px] font-medium text-ink-secondary">头部客户交付</span>
+                </div>
+                <p class="text-[14px] leading-[1.75] text-ink-secondary">
+                  主导车载中文语音助手规划、迭代、运营与商业化，打造事业部主力营收方案（激活超千万、日活高于 12%）；后期（约半年）兼任海外语音产品线负责人，推动首批基础海外语音方案完成 0–1 落地。
+                </p>
+              </div>
+              <div class="no-print flex shrink-0 items-center gap-1 rounded-lg border border-line bg-subtle px-2.5 py-1.5 text-xs font-medium text-ink-secondary mt-0.5">
+                <span class="case-toggle-label">展开</span>
+                <svg class="chevron-icon h-3.5 w-3.5 text-ink-muted" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </div>
+            </div>
+          </button>
+
+          <div id="case-panel-3" class="accordion-wrapper">
+            <div class="accordion-inner">
+              <div class="border-t border-line bg-subtle/50 px-5 py-5 sm:px-6 space-y-3.5 text-[13.5px] leading-[1.75] text-ink-secondary">
+                <div>
+                  <span class="font-semibold text-ink">中文主力产品与客户交付：</span>
+                  负责车载中文语音助手的产品规划、落地、迭代、运营与商业化，打造为事业部主力产品与营收方案，实现激活超千万、日活高于 12%；曾服务上汽、比亚迪、五十铃、奇瑞、顺丰及多家知名互联网汽车厂商与方案商，获客户较高评价。
+                </div>
+                <div>
+                  <span class="font-semibold text-ink">海外产品线 0–1 起步：</span>
+                  后期兼任海外语音产品线负责人（历时约半年），负责业务线早期筹建、整体规划、重点项目对接与人员协同；依托英语专业八级与跨文化沟通能力，推动首批基础海外语音方案完成从无到有的验证与落地。
+                </div>
+                <div>
+                  <span class="font-semibold text-ink">能力沉淀：</span>
+                  在 5 年语音技术方案商历练中，深入理解语音全链路技术原理与甲乙方诉求差异，沉淀了扎实的项目管理、跨组织推进与复杂项目交付能力。
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== 模块五：教育背景与语言资质 ==================== -->
+    <section id="education" class="scroll-mt-20 mb-14 sm:mb-16">
+      <div class="mb-5 flex items-baseline justify-between border-b border-line pb-3">
+        <h2 class="text-base sm:text-lg font-semibold tracking-tight text-ink">教育背景与资质</h2>
+        <span class="text-xs text-ink-muted">Education &amp; Credentials</span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="rounded-xl border border-line bg-surface p-5">
+          <div class="text-xs font-medium text-ink-muted mb-1">教育经历</div>
+          <div class="text-[15px] font-semibold text-ink">广东工业大学</div>
+          <div class="mt-1 text-[13.5px] text-ink-secondary tabular-nums">
+            本科 · 英语专业 · 2012.09 – 2016.06
+          </div>
+        </div>
+        <div class="rounded-xl border border-line bg-surface p-5">
+          <div class="text-xs font-medium text-ink-muted mb-1">资格证书</div>
+          <div class="text-[15px] font-semibold text-ink">英语专业八级（TEM-8）</div>
+          <div class="mt-1 text-[13.5px] text-ink-secondary">
+            普通话二级甲等
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 模块六：极简页脚 ==================== -->
+    <footer class="no-print border-t border-line pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-ink-muted">
+      <p>感谢阅读 · 期待进一步交流下一代 AI 语音与智能硬件交互</p>
+      <div class="flex flex-wrap items-center gap-4">
+        <button type="button" onclick="copyText('13650962928', '已复制手机号：13650962928')" class="hover:text-ink transition-colors">
+          复制电话
+        </button>
+        <button type="button" onclick="copyText('linger.huang@qq.com', '已复制邮箱：linger.huang@qq.com')" class="hover:text-ink transition-colors">
+          复制邮箱
+        </button>
+        <button type="button" onclick="window.print()" class="hover:text-ink transition-colors">
+          打印 / 导出 PDF
+        </button>
+        <a href="#top" class="hover:text-ink transition-colors">
+          回到顶部 ↑
+        </a>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ==================== 轻量底部 Toast 提示 ==================== -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="no-print fixed bottom-6 left-1/2 z-50 rounded-full bg-accent px-4 py-2 text-xs font-medium text-white shadow-lg"
+  >
+    已复制到剪贴板
+  </div>
+
+  <!-- ==================== 交互逻辑脚本 ==================== -->
+  <script>
+    const CASE_IDS = [1, 2, 3];
+    let toastTimer = null;
+    let currentPhotoUrl = null;
+
+    /**
+     * 触发本地职业照选择器（仅用于本地实时预览，不上传至任何服务器）
+     */
+    function triggerPhotoPicker() {
+      const input = document.getElementById('photo-input');
+      if (input) input.click();
+    }
+
+    /**
+     * 照片加载成功时切换展示态
+     */
+    function handlePhotoLoad() {
+      const frame = document.getElementById('photo-frame');
+      const img = document.getElementById('profile-photo');
+      const placeholder = document.getElementById('photo-placeholder');
+      const hoverTip = document.getElementById('photo-hover-tip');
+
+      if (frame) frame.classList.remove('photo-empty');
+      if (img) {
+        img.classList.remove('opacity-0');
+        img.classList.add('opacity-100');
+      }
+      if (placeholder) placeholder.classList.add('hidden');
+      if (hoverTip) {
+        hoverTip.classList.remove('hidden');
+        hoverTip.classList.add('flex');
+      }
+    }
+
+    /**
+     * 默认 avatar.jpg 未放置时静默保持极简占位态
+     */
+    function handlePhotoError() {
+      const frame = document.getElementById('photo-frame');
+      const img = document.getElementById('profile-photo');
+      const placeholder = document.getElementById('photo-placeholder');
+
+      if (frame) frame.classList.add('photo-empty');
+      if (img) {
+        img.classList.add('opacity-0');
+        img.classList.remove('opacity-100');
+      }
+      if (placeholder) placeholder.classList.remove('hidden');
+    }
+
+    /**
+     * 处理本地选图并生成浏览器本地预览
+     */
+    function handlePhotoUpload(event) {
+      try {
+        const file = event.target && event.target.files && event.target.files[0];
+        if (!file) return;
+        const img = document.getElementById('profile-photo');
+        if (!img) return;
+
+        if (currentPhotoUrl) {
+          URL.revokeObjectURL(currentPhotoUrl);
+        }
+        currentPhotoUrl = URL.createObjectURL(file);
+        img.src = currentPhotoUrl;
+        showToast('已加载本地照片预览（部署时放同目录 avatar.jpg 即可）');
+      } catch (err) {
+        showToast('照片预览失败，请换一张图片重试');
+      }
+    }
+
+    /**
+     * 显示底部轻量 Toast 提示
+     */
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      if (!toast) return;
+      toast.textContent = message;
+      toast.classList.add('show');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.remove('show');
+      }, 2200);
+    }
+
+    /**
+     * 复制文本到剪贴板（兼容 iFrame 与移动端浏览器）
+     */
+    function copyText(text, successMsg) {
+      try {
+        const textarea = document.createElement('textarea');
+        textarea.value = text;
+        textarea.setAttribute('readonly', '');
+        textarea.style.position = 'fixed';
+        textarea.style.opacity = '0';
+        textarea.style.left = '-9999px';
+        document.body.appendChild(textarea);
+        textarea.select();
+        textarea.setSelectionRange(0, textarea.value.length);
+        const copied = document.execCommand('copy');
+        document.body.removeChild(textarea);
+
+        if (copied) {
+          showToast(successMsg || '已复制到剪贴板');
+          return;
+        }
+      } catch (err) {
+        // 回退至 Clipboard API
+      }
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          showToast(successMsg || '已复制到剪贴板');
+        }).catch(() => {
+          showToast('复制失败，请手动选择复制');
+        });
+      } else {
+        showToast('复制失败，请手动选择复制');
+      }
+    }
+
+    /**
+     * 设置单个 Case 卡片的展开/收起状态
+     */
+    function setCaseState(id, isOpen) {
+      const btn = document.getElementById(`case-btn-${id}`);
+      const panel = document.getElementById(`case-panel-${id}`);
+      if (!btn || !panel) return;
+
+      const label = btn.querySelector('.case-toggle-label');
+      btn.setAttribute('aria-expanded', String(isOpen));
+      btn.classList.toggle('is-open-btn', isOpen);
+      panel.classList.toggle('is-open', isOpen);
+      if (label) {
+        label.textContent = isOpen ? '收起' : '展开';
+      }
+    }
+
+    /**
+     * 切换单个 Case 卡片并同步顶部双视角状态
+     */
+    function toggleCase(id) {
+      const panel = document.getElementById(`case-panel-${id}`);
+      if (!panel) return;
+      const willOpen = !panel.classList.contains('is-open');
+      setCaseState(id, willOpen);
+      syncModeButtons();
+    }
+
+    /**
+     * 根据当前卡片展开情况同步顶部「HR 速览 / 业务深挖」高亮态
+     */
+    function syncModeButtons() {
+      const allOpen = CASE_IDS.every((id) => {
+        const panel = document.getElementById(`case-panel-${id}`);
+        return panel && panel.classList.contains('is-open');
+      });
+      updateModeButtonStyles(allOpen ? 'deep' : 'hr');
+    }
+
+    /**
+     * 更新顶部双视角切换按钮样式
+     */
+    function updateModeButtonStyles(mode) {
+      const btnHr = document.getElementById('btn-mode-hr');
+      const btnDeep = document.getElementById('btn-mode-deep');
+      if (!btnHr || !btnDeep) return;
+
+      const activeClasses = ['bg-accent', 'text-white', 'shadow-sm'];
+      const inactiveClasses = ['text-ink-secondary', 'hover:text-ink'];
+
+      if (mode === 'deep') {
+        btnDeep.classList.add(...activeClasses);
+        btnDeep.classList.remove(...inactiveClasses);
+        btnDeep.setAttribute('aria-selected', 'true');
+
+        btnHr.classList.remove(...activeClasses);
+        btnHr.classList.add(...inactiveClasses);
+        btnHr.setAttribute('aria-selected', 'false');
+      } else {
+        btnHr.classList.add(...activeClasses);
+        btnHr.classList.remove(...inactiveClasses);
+        btnHr.setAttribute('aria-selected', 'true');
+
+        btnDeep.classList.remove(...activeClasses);
+        btnDeep.classList.add(...inactiveClasses);
+        btnDeep.setAttribute('aria-selected', 'false');
+      }
+    }
+
+    /**
+     * 顶部一键切换「HR 速览」与「业务深挖」
+     */
+    function setViewMode(mode) {
+      const isDeep = mode === 'deep';
+      CASE_IDS.forEach((id) => setCaseState(id, isDeep));
+      updateModeButtonStyles(mode);
+
+      if (isDeep) {
+        showToast('已切换至「业务深挖」，展开全部项目架构细节');
+        const casesSection = document.getElementById('cases');
+        if (casesSection) {
+          const rect = casesSection.getBoundingClientRect();
+          // 若当前不在项目区附近，平滑滚动引导至项目深挖区
+          if (rect.top > window.innerHeight * 0.6 || rect.bottom < 80) {
+            casesSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        }
+      } else {
+        showToast('已切换至「HR 速览」，收起项目展开项');
+      }
+    }
+
+    /**
+     * 监听滚动高亮顶部锚点导航
+     */
+    document.addEventListener('DOMContentLoaded', () => {
+      const navLinks = document.querySelectorAll('.nav-link');
+      const sectionIds = ['experience', 'capabilities', 'cases', 'education'];
+      const sections = sectionIds
+        .map((id) => document.getElementById(id))
+        .filter(Boolean);
+
+      if ('IntersectionObserver' in window && sections.length > 0) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                const id = entry.target.getAttribute('id');
+                navLinks.forEach((link) => {
+                  link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+                });
+              }
+            });
+          },
+          {
+            rootMargin: '-20% 0px -65% 0px',
+            threshold: 0,
+          }
+        );
+
+        sections.forEach((section) => observer.observe(section));
+      }
+    });
+  </script>
+</body>
+</html>
